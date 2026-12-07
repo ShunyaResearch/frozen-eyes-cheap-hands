@@ -1,0 +1,5669 @@
+{
+ "generated": 1200,
+ "own_paraphrase_accuracy": {
+  "qwen_letter": 0.6041666666666666,
+  "qwen_score": 0.9916666666666667,
+  "minilm_nearest": 0.9991666666666666
+ },
+ "chosen": "minilm_nearest",
+ "kept": 1124,
+ "dropped": {
+  "wrong_match": 1,
+  "duplicate": 25,
+  "matches_training": 45,
+  "matches_test": 5
+ },
+ "kept_per_task": [
+  52,
+  52,
+  57,
+  59,
+  58,
+  56,
+  54,
+  54,
+  57,
+  59,
+  57,
+  58,
+  56,
+  58,
+  48,
+  57,
+  59,
+  60,
+  53,
+  60
+ ],
+ "kept_per_style": [
+  186,
+  199,
+  199,
+  200,
+  147,
+  193
+ ],
+ "paraphrases": [
+  [
+   0,
+   0,
+   "The middle drawer of the cabinet should be opened"
+  ],
+  [
+   0,
+   0,
+   "Open the drawer located in the middle of the cabinet"
+  ],
+  [
+   0,
+   0,
+   "Middle drawer of the cabinet \u2013 open it"
+  ],
+  [
+   0,
+   0,
+   "Open the central drawer of the cabinet"
+  ],
+  [
+   0,
+   0,
+   "The cabinet's middle drawer needs to be opened"
+  ],
+  [
+   0,
+   0,
+   "Open the middle drawer found in the cabinet"
+  ],
+  [
+   0,
+   0,
+   "Open the drawer that is in the middle of the cabinet"
+  ],
+  [
+   0,
+   0,
+   "The middle drawer on the cabinet must be opened"
+  ],
+  [
+   0,
+   0,
+   "Open the cabinet's central drawer"
+  ],
+  [
+   0,
+   1,
+   "Could you open the middle drawer of the cabinet?"
+  ],
+  [
+   0,
+   1,
+   "Open the middle drawer on the cabinet, please."
+  ],
+  [
+   0,
+   1,
+   "I need you to open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   1,
+   "Can you open the middle drawer from the cabinet?"
+  ],
+  [
+   0,
+   1,
+   "Open the middle drawer of the cabinet for me."
+  ],
+  [
+   0,
+   1,
+   "Please open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   1,
+   "Would you mind opening the middle drawer of the cabinet?"
+  ],
+  [
+   0,
+   1,
+   "Open the middle drawer on the cabinet."
+  ],
+  [
+   0,
+   1,
+   "Can you open the middle drawer of the cabinet?"
+  ],
+  [
+   0,
+   1,
+   "Go ahead and open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   2,
+   "Could you kindly open the middle drawer of the cabinet for me? I would really appreciate it, as I need to access some items stored there."
+  ],
+  [
+   0,
+   2,
+   "I was wondering if you could open the middle drawer of the cabinet? It would make it much easier for me to retrieve what I need from that location."
+  ],
+  [
+   0,
+   2,
+   "Would you be so kind as to open the middle drawer of the cabinet? I\u2019m trying to organize a few things and it would be a great help."
+  ],
+  [
+   0,
+   2,
+   "If you don\u2019t mind, could you open the middle drawer of the cabinet? I\u2019m currently in the process of tidying up and need to access some supplies."
+  ],
+  [
+   0,
+   2,
+   "I\u2019m hoping you can assist me by opening the middle drawer of the cabinet. It\u2019s a bit of a tight spot and I\u2019d really value your help."
+  ],
+  [
+   0,
+   2,
+   "Might I ask you to open the middle drawer of the cabinet? I\u2019m trying to locate a specific item and it\u2019s currently out of reach."
+  ],
+  [
+   0,
+   2,
+   "Would it be possible for you to open the middle drawer of the cabinet? I need to retrieve something important and I\u2019m finding it a bit challenging to reach."
+  ],
+  [
+   0,
+   2,
+   "I was hoping you could open the middle drawer of the cabinet for me. It would be a huge help, as I\u2019m not able to reach it easily."
+  ],
+  [
+   0,
+   2,
+   "Could you please open the middle drawer of the cabinet? I\u2019m in the middle of a task and this would make things much more efficient for me."
+  ],
+  [
+   0,
+   2,
+   "If you have the time, could you open the middle drawer of the cabinet? I\u2019m trying to stay organized and this is one of the last things I need to complete."
+  ],
+  [
+   0,
+   3,
+   "It's raining heavily outside, so open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "The clock shows 3:45 PM, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "The sun is shining brightly today, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "I just finished my coffee, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "The temperature is 72 degrees Fahrenheit, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "I need to organize the tools, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "The dog is sleeping on the couch, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "I\u2019m feeling a bit tired, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "The mail arrived this morning, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   3,
+   "I have a meeting in 15 minutes, open the middle drawer of the cabinet."
+  ],
+  [
+   0,
+   4,
+   "Open the middle drawer in the cabinet."
+  ],
+  [
+   0,
+   4,
+   "Open the middle drawer located in the cabinet."
+  ],
+  [
+   0,
+   4,
+   "Open the middle drawer from the cabinet."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet is open."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet has been successfully opened."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet is in an open position."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet is accessible and open."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet is fully opened and ready to use."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet is now open and functional."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet is open, allowing access to its contents."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet is open, as requested."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet has been opened by the robot."
+  ],
+  [
+   0,
+   5,
+   "The middle drawer of the cabinet is open, fulfilling the task."
+  ],
+  [
+   1,
+   0,
+   "Position the bowl on the stove"
+  ],
+  [
+   1,
+   0,
+   "Set the bowl on the stove"
+  ],
+  [
+   1,
+   0,
+   "The bowl should be placed on the stove"
+  ],
+  [
+   1,
+   0,
+   "On the stove, put the bowl"
+  ],
+  [
+   1,
+   0,
+   "The stove needs the bowl placed on it"
+  ],
+  [
+   1,
+   0,
+   "Bowl on stove \u2013 put it there"
+  ],
+  [
+   1,
+   0,
+   "Transfer the bowl to the stove"
+  ],
+  [
+   1,
+   0,
+   "The bowl must be on the stove"
+  ],
+  [
+   1,
+   1,
+   "Could you put the bowl on the stove?"
+  ],
+  [
+   1,
+   1,
+   "Can you please put the bowl on the stove?"
+  ],
+  [
+   1,
+   1,
+   "Just put the bowl on the stove, will you?"
+  ],
+  [
+   1,
+   1,
+   "Would you mind putting the bowl on the stove?"
+  ],
+  [
+   1,
+   1,
+   "I need the bowl on the stove, could you do that?"
+  ],
+  [
+   1,
+   1,
+   "Can I get you to put the bowl on the stove?"
+  ],
+  [
+   1,
+   1,
+   "Put the bowl on the stove, thanks."
+  ],
+  [
+   1,
+   1,
+   "You know, put the bowl on the stove, please."
+  ],
+  [
+   1,
+   1,
+   "Could you go ahead and put the bowl on the stove?"
+  ],
+  [
+   1,
+   1,
+   "Let me know when you've put the bowl on the stove."
+  ],
+  [
+   1,
+   2,
+   "Could you kindly place the bowl onto the stove, please? I need to ensure the bowl is in the right spot for cooking."
+  ],
+  [
+   1,
+   2,
+   "Would you be so kind as to put the bowl on the stove? It\u2019s important for the cooking process to proceed smoothly."
+  ],
+  [
+   1,
+   2,
+   "Might I ask you to put the bowl on the stove? This will help prepare the meal properly."
+  ],
+  [
+   1,
+   2,
+   "Could you please put the bowl on the stove? That way, everything will be ready for when the food is ready to cook."
+  ],
+  [
+   1,
+   2,
+   "Would you mind placing the bowl on the stove? It\u2019s necessary for the cooking to start correctly."
+  ],
+  [
+   1,
+   2,
+   "If you don\u2019t mind, could you put the bowl on the stove? That would make the cooking process much easier."
+  ],
+  [
+   1,
+   2,
+   "Would you be willing to put the bowl on the stove? It\u2019s a small request that will help with the meal preparation."
+  ],
+  [
+   1,
+   2,
+   "May I ask you to put the bowl on the stove? This is part of the steps needed to prepare the dish."
+  ],
+  [
+   1,
+   2,
+   "Could you kindly place the bowl on the stove? It\u2019s one of the key steps in getting the food ready."
+  ],
+  [
+   1,
+   2,
+   "Would you please put the bowl on the stove? That way, we can begin the cooking process without any issues."
+  ],
+  [
+   1,
+   3,
+   "It's raining heavily outside, but the robot needs to put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The clock shows 3 PM, and the robot has to put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The sun is shining brightly today, but the robot must put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The temperature is dropping, yet the robot should put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The cat is sleeping on the couch, but the robot needs to put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The lights are flickering, but the robot has to put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The dog is barking at the door, yet the robot must put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The refrigerator is making noise, but the robot should put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The window is open, but the robot needs to put the bowl on the stove."
+  ],
+  [
+   1,
+   3,
+   "The phone is ringing, yet the robot has to put the bowl on the stove."
+  ],
+  [
+   1,
+   4,
+   "Bowl on stove."
+  ],
+  [
+   1,
+   4,
+   "Move the bowl to the stove."
+  ],
+  [
+   1,
+   4,
+   "Bowl to stove."
+  ],
+  [
+   1,
+   4,
+   "Place the bowl at the stove."
+  ],
+  [
+   1,
+   5,
+   "A bowl is placed on the stove."
+  ],
+  [
+   1,
+   5,
+   "The bowl is located on the stove."
+  ],
+  [
+   1,
+   5,
+   "The stove has a bowl on it."
+  ],
+  [
+   1,
+   5,
+   "There is a bowl on the stove."
+  ],
+  [
+   1,
+   5,
+   "The bowl is situated on the stove."
+  ],
+  [
+   1,
+   5,
+   "On the stove, there is a bowl."
+  ],
+  [
+   1,
+   5,
+   "The bowl is positioned on the stove."
+  ],
+  [
+   1,
+   5,
+   "The stove contains a bowl."
+  ],
+  [
+   1,
+   5,
+   "A bowl is sitting on the stove."
+  ],
+  [
+   1,
+   5,
+   "The bowl is placed upon the stove."
+  ],
+  [
+   2,
+   0,
+   "Place the wine bottle atop the cabinet"
+  ],
+  [
+   2,
+   0,
+   "Position the wine bottle on the cabinet's top"
+  ],
+  [
+   2,
+   0,
+   "Put the cabinet on top of the wine bottle"
+  ],
+  [
+   2,
+   0,
+   "The wine bottle should be placed on the cabinet"
+  ],
+  [
+   2,
+   0,
+   "On top of the cabinet, put the wine bottle"
+  ],
+  [
+   2,
+   0,
+   "The cabinet needs the wine bottle on top of it"
+  ],
+  [
+   2,
+   0,
+   "Put the wine bottle so it is on top of the cabinet"
+  ],
+  [
+   2,
+   0,
+   "Place the wine bottle above the cabinet"
+  ],
+  [
+   2,
+   0,
+   "The wine bottle must be on top of the cabinet"
+  ],
+  [
+   2,
+   0,
+   "Put the cabinet with the wine bottle on top of it"
+  ],
+  [
+   2,
+   1,
+   "Could you put the wine bottle on top of the cabinet?"
+  ],
+  [
+   2,
+   1,
+   "Can you place the wine bottle on the cabinet?"
+  ],
+  [
+   2,
+   1,
+   "Please put that wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   1,
+   "I need the wine bottle on the cabinet, could you do that?"
+  ],
+  [
+   2,
+   1,
+   "Would you mind putting the wine bottle on the cabinet?"
+  ],
+  [
+   2,
+   1,
+   "Could you put the wine bottle up on the cabinet?"
+  ],
+  [
+   2,
+   1,
+   "Put the wine bottle on the cabinet, thanks."
+  ],
+  [
+   2,
+   1,
+   "Can you put the wine bottle on top of the cabinet?"
+  ],
+  [
+   2,
+   1,
+   "I want the wine bottle on the cabinet, can you help?"
+  ],
+  [
+   2,
+   1,
+   "Put the wine bottle on the cabinet, please."
+  ],
+  [
+   2,
+   2,
+   "Could you kindly place the wine bottle on top of the cabinet, please? It would be very helpful for keeping the kitchen area organized and tidy."
+  ],
+  [
+   2,
+   2,
+   "Might I politely request that you put the wine bottle on top of the cabinet? This would make it easier to access and keep the space looking neat."
+  ],
+  [
+   2,
+   2,
+   "If you don\u2019t mind, could you put the wine bottle on top of the cabinet? It would make the area more visually appealing and practical."
+  ],
+  [
+   2,
+   2,
+   "Would you be so kind as to place the wine bottle on top of the cabinet? This small action would greatly assist in maintaining a clean and functional environment."
+  ],
+  [
+   2,
+   2,
+   "I was wondering if you could put the wine bottle on top of the cabinet. It would help keep things in order and make the space more pleasant."
+  ],
+  [
+   2,
+   2,
+   "Could you please put the wine bottle on top of the cabinet? It would be a great help in keeping the room tidy and everything in its proper place."
+  ],
+  [
+   2,
+   2,
+   "If it\u2019s not too much trouble, would you mind placing the wine bottle on top of the cabinet? This would make the area more organized and accessible."
+  ],
+  [
+   2,
+   2,
+   "I would be grateful if you could put the wine bottle on top of the cabinet. It would contribute to a more orderly and welcoming environment."
+  ],
+  [
+   2,
+   2,
+   "Would you kindly put the wine bottle on top of the cabinet? This would help maintain a clean and efficient layout in the kitchen."
+  ],
+  [
+   2,
+   2,
+   "Could you please place the wine bottle on top of the cabinet? It would be very helpful in keeping the area neat and everything where it belongs."
+  ],
+  [
+   2,
+   3,
+   "It's a beautiful sunny day outside. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "The clock just struck midnight. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "There's a strong breeze coming from the north. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "The temperature has dropped below freezing. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "I need to water the plants before dinner. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "The mailman is coming in ten minutes. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "The dog is barking at the window. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "There's a rainbow in the sky today. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "The power is going to be out soon. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   3,
+   "I should finish my work before the meeting. Put the wine bottle on top of the cabinet."
+  ],
+  [
+   2,
+   4,
+   "Place wine bottle on cabinet"
+  ],
+  [
+   2,
+   4,
+   "Put wine bottle atop the cabinet"
+  ],
+  [
+   2,
+   4,
+   "Position wine bottle on top of cabinet"
+  ],
+  [
+   2,
+   4,
+   "Set wine bottle on the cabinet"
+  ],
+  [
+   2,
+   4,
+   "Position the wine bottle on cabinet top"
+  ],
+  [
+   2,
+   4,
+   "Place wine bottle on the cabinet's top"
+  ],
+  [
+   2,
+   4,
+   "Set the wine bottle on top of the cabinet"
+  ],
+  [
+   2,
+   5,
+   "A wine bottle is placed on top of the cabinet."
+  ],
+  [
+   2,
+   5,
+   "The wine bottle is located on the surface of the cabinet."
+  ],
+  [
+   2,
+   5,
+   "The cabinet has the wine bottle positioned above it."
+  ],
+  [
+   2,
+   5,
+   "The wine bottle is situated on the top part of the cabinet."
+  ],
+  [
+   2,
+   5,
+   "The cabinet's top surface is occupied by the wine bottle."
+  ],
+  [
+   2,
+   5,
+   "The wine bottle is resting on the cabinet's upper edge."
+  ],
+  [
+   2,
+   5,
+   "The cabinet is positioned with the wine bottle on its top."
+  ],
+  [
+   2,
+   5,
+   "The wine bottle is found on the cabinet's uppermost part."
+  ],
+  [
+   2,
+   5,
+   "The cabinet has the wine bottle placed on its top surface."
+  ],
+  [
+   2,
+   5,
+   "The wine bottle is located on the cabinet's top area."
+  ],
+  [
+   3,
+   0,
+   "Place the bowl into the top drawer after opening it"
+  ],
+  [
+   3,
+   0,
+   "Open the upper drawer and then insert the bowl inside"
+  ],
+  [
+   3,
+   0,
+   "The bowl should be placed in the top drawer once it is opened"
+  ],
+  [
+   3,
+   0,
+   "Open the top drawer and then put the bowl inside it"
+  ],
+  [
+   3,
+   0,
+   "Put the bowl inside the top drawer after it has been opened"
+  ],
+  [
+   3,
+   0,
+   "Open the drawer at the top and put the bowl into it"
+  ],
+  [
+   3,
+   0,
+   "The task is to open the top drawer and place the bowl inside"
+  ],
+  [
+   3,
+   0,
+   "Put the bowl into the top drawer following its opening"
+  ],
+  [
+   3,
+   0,
+   "Open the upper drawer and then position the bowl inside"
+  ],
+  [
+   3,
+   0,
+   "After opening the top drawer, place the bowl within it"
+  ],
+  [
+   3,
+   1,
+   "Could you open the top drawer and put the bowl inside?"
+  ],
+  [
+   3,
+   1,
+   "Open the top drawer and place the bowl in there, please."
+  ],
+  [
+   3,
+   1,
+   "Just open the top drawer and put the bowl inside, okay?"
+  ],
+  [
+   3,
+   1,
+   "I need you to open the top drawer and put the bowl in."
+  ],
+  [
+   3,
+   1,
+   "Open the top drawer and put the bowl inside, will you?"
+  ],
+  [
+   3,
+   1,
+   "Can you open the top drawer and put the bowl in there?"
+  ],
+  [
+   3,
+   1,
+   "Open the top drawer and place the bowl inside, thanks."
+  ],
+  [
+   3,
+   1,
+   "Please open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   1,
+   "Open the top drawer and put the bowl in, got it?"
+  ],
+  [
+   3,
+   1,
+   "Could you open the top drawer and put the bowl inside for me?"
+  ],
+  [
+   3,
+   2,
+   "Could you kindly open the top drawer and place the bowl inside for me? It would be so helpful to have the bowl organized and accessible."
+  ],
+  [
+   3,
+   2,
+   "I was wondering if you could open the top drawer and put the bowl in there. It would make things much easier to keep track of."
+  ],
+  [
+   3,
+   2,
+   "Would you be so kind as to open the top drawer and put the bowl inside? I\u2019m trying to keep everything in order and tidy."
+  ],
+  [
+   3,
+   2,
+   "If you don\u2019t mind, could you open the top drawer and place the bowl inside? It would be great to have the bowl in a designated spot."
+  ],
+  [
+   3,
+   2,
+   "I\u2019m hoping you could open the top drawer and put the bowl inside. It would make the space more organized and functional."
+  ],
+  [
+   3,
+   2,
+   "Might I ask you to open the top drawer and put the bowl in there? It would be a big help to have the bowl in a safe and accessible place."
+  ],
+  [
+   3,
+   2,
+   "Could you please open the top drawer and put the bowl inside? I\u2019m trying to maintain a neat and orderly environment."
+  ],
+  [
+   3,
+   2,
+   "I\u2019d really appreciate it if you could open the top drawer and place the bowl there. It would make things much more convenient."
+  ],
+  [
+   3,
+   2,
+   "Would you mind opening the top drawer and putting the bowl inside? It would be wonderful to have the bowl neatly stored."
+  ],
+  [
+   3,
+   2,
+   "If you could open the top drawer and put the bowl in there, that would be very much appreciated. It helps keep everything in its proper place."
+  ],
+  [
+   3,
+   3,
+   "It's a beautiful day outside, so open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "The clock shows 3 PM, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "The sun is shining brightly today, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "There's a light breeze coming through the window, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "The weather forecast says rain is coming, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "The time is 8 AM, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "The birds are singing outside, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "It\u2019s almost time for dinner, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "The temperature is dropping slightly, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   3,
+   "The sky is clear and blue, open the top drawer and put the bowl inside."
+  ],
+  [
+   3,
+   4,
+   "Open top drawer, place bowl inside."
+  ],
+  [
+   3,
+   4,
+   "Open the top drawer and put the bowl in."
+  ],
+  [
+   3,
+   4,
+   "Open the upper drawer and insert the bowl."
+  ],
+  [
+   3,
+   4,
+   "Open the top drawer then place the bowl inside."
+  ],
+  [
+   3,
+   4,
+   "Open the top drawer and position the bowl within."
+  ],
+  [
+   3,
+   4,
+   "Open the top drawer and put the bowl into it."
+  ],
+  [
+   3,
+   4,
+   "Open the top drawer and place the bowl inside it."
+  ],
+  [
+   3,
+   4,
+   "Open the top drawer and insert the bowl."
+  ],
+  [
+   3,
+   4,
+   "Open the top drawer and put the bowl in there."
+  ],
+  [
+   3,
+   5,
+   "A bowl is placed inside the top drawer of the cabinet."
+  ],
+  [
+   3,
+   5,
+   "The top drawer is open and contains a bowl."
+  ],
+  [
+   3,
+   5,
+   "The bowl is located inside the top drawer."
+  ],
+  [
+   3,
+   5,
+   "The top drawer is open and has a bowl inside it."
+  ],
+  [
+   3,
+   5,
+   "A bowl is found inside the top drawer."
+  ],
+  [
+   3,
+   5,
+   "The top drawer is open with a bowl placed inside."
+  ],
+  [
+   3,
+   5,
+   "The bowl is inside the top drawer, which is open."
+  ],
+  [
+   3,
+   5,
+   "The top drawer contains a bowl and is open."
+  ],
+  [
+   3,
+   5,
+   "The bowl is located inside the open top drawer."
+  ],
+  [
+   3,
+   5,
+   "The top drawer is open and holds a bowl."
+  ],
+  [
+   4,
+   0,
+   "Place the bowl atop the cabinet."
+  ],
+  [
+   4,
+   0,
+   "Position the bowl on the cabinet's top."
+  ],
+  [
+   4,
+   0,
+   "Put the bowl at the top of the cabinet."
+  ],
+  [
+   4,
+   0,
+   "The cabinet's top should have the bowl placed on it."
+  ],
+  [
+   4,
+   0,
+   "On the cabinet, place the bowl on top."
+  ],
+  [
+   4,
+   0,
+   "Put the bowl on the upper part of the cabinet."
+  ],
+  [
+   4,
+   0,
+   "The bowl needs to be placed on top of the cabinet."
+  ],
+  [
+   4,
+   0,
+   "On the cabinet, put the bowl above it."
+  ],
+  [
+   4,
+   0,
+   "The task is to place the bowl on the cabinet's top surface."
+  ],
+  [
+   4,
+   0,
+   "Put the bowl so it is on top of the cabinet."
+  ],
+  [
+   4,
+   1,
+   "Could you put the bowl on top of the cabinet?"
+  ],
+  [
+   4,
+   1,
+   "Please put that bowl on the cabinet."
+  ],
+  [
+   4,
+   1,
+   "Put the bowl on top of the cabinet, would you?"
+  ],
+  [
+   4,
+   1,
+   "Can you put the bowl on the cabinet?"
+  ],
+  [
+   4,
+   1,
+   "I need the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   1,
+   "Would you mind putting the bowl on the cabinet?"
+  ],
+  [
+   4,
+   1,
+   "Put the bowl on the cabinet, thanks."
+  ],
+  [
+   4,
+   1,
+   "Can you place the bowl on top of the cabinet?"
+  ],
+  [
+   4,
+   1,
+   "Put that bowl on the cabinet, please."
+  ],
+  [
+   4,
+   1,
+   "Please put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   2,
+   "Could you kindly place the bowl on top of the cabinet so that it is neatly arranged and easily accessible for future use?"
+  ],
+  [
+   4,
+   2,
+   "Would you be so kind as to put the bowl on the cabinet's surface, ensuring it is positioned properly and in a tidy manner?"
+  ],
+  [
+   4,
+   2,
+   "I would greatly appreciate it if you could put the bowl on top of the cabinet, helping to keep the kitchen area organized and tidy."
+  ],
+  [
+   4,
+   2,
+   "Might I ask you to put the bowl on the cabinet, as this will help maintain a clean and functional workspace?"
+  ],
+  [
+   4,
+   2,
+   "If you could put the bowl on top of the cabinet, that would be very helpful in keeping everything in order and within reach."
+  ],
+  [
+   4,
+   2,
+   "Could you please place the bowl on the cabinet, as it would make the space look more organized and well-maintained?"
+  ],
+  [
+   4,
+   2,
+   "Would you mind putting the bowl on top of the cabinet, as it would contribute to a more efficient and neat kitchen environment?"
+  ],
+  [
+   4,
+   2,
+   "I\u2019m wondering if you could put the bowl on the cabinet, which would make it easier to locate and use when needed."
+  ],
+  [
+   4,
+   2,
+   "If you\u2019re able to put the bowl on the cabinet, it would make a big difference in keeping the area tidy and well-structured."
+  ],
+  [
+   4,
+   2,
+   "Could you kindly put the bowl on top of the cabinet, as this simple action would greatly assist in maintaining a clean and orderly kitchen?"
+  ],
+  [
+   4,
+   3,
+   "It's a beautiful sunny day today. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "The time is 3:45 PM. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "There are some clouds in the sky. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "The temperature is 72 degrees. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "The clock just struck noon. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "It\u2019s raining lightly outside. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "The sun is shining brightly. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "The hour hand is pointing to 7. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "There\u2019s a breeze coming through the window. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   3,
+   "The moon is just rising in the sky. Put the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   4,
+   "Place the bowl on the cabinet."
+  ],
+  [
+   4,
+   4,
+   "Put the bowl atop the cabinet."
+  ],
+  [
+   4,
+   4,
+   "Position the bowl on top of the cabinet."
+  ],
+  [
+   4,
+   4,
+   "Move the bowl to the cabinet's top."
+  ],
+  [
+   4,
+   4,
+   "Place the bowl above the cabinet."
+  ],
+  [
+   4,
+   4,
+   "Put the bowl on the cabinet's surface."
+  ],
+  [
+   4,
+   4,
+   "Position the bowl on the cabinet top."
+  ],
+  [
+   4,
+   4,
+   "Place the bowl on the cabinet's upper part."
+  ],
+  [
+   4,
+   5,
+   "A bowl is located on the top surface of the cabinet."
+  ],
+  [
+   4,
+   5,
+   "The cabinet has a bowl placed upon its upper part."
+  ],
+  [
+   4,
+   5,
+   "The bowl is positioned above the cabinet, resting on its surface."
+  ],
+  [
+   4,
+   5,
+   "The cabinet's top has a bowl placed on it."
+  ],
+  [
+   4,
+   5,
+   "The bowl is situated on the cabinet's upper section."
+  ],
+  [
+   4,
+   5,
+   "The cabinet is topped with a bowl."
+  ],
+  [
+   4,
+   5,
+   "A bowl is found on the top of the cabinet."
+  ],
+  [
+   4,
+   5,
+   "The cabinet's upper area contains a bowl."
+  ],
+  [
+   4,
+   5,
+   "The bowl is on the cabinet's top surface."
+  ],
+  [
+   4,
+   5,
+   "The cabinet has a bowl placed on its top."
+  ],
+  [
+   5,
+   0,
+   "Move the plate to the front of the stove"
+  ],
+  [
+   5,
+   0,
+   "Place the plate at the front of the stove"
+  ],
+  [
+   5,
+   0,
+   "Push the plate toward the front of the stove"
+  ],
+  [
+   5,
+   0,
+   "Take the plate and put it at the front of the stove"
+  ],
+  [
+   5,
+   0,
+   "Transfer the plate to the front of the stove"
+  ],
+  [
+   5,
+   0,
+   "Move the plate to the front part of the stove"
+  ],
+  [
+   5,
+   0,
+   "Push the plate so it ends up at the front of the stove"
+  ],
+  [
+   5,
+   0,
+   "Position the plate at the front of the stove by pushing it"
+  ],
+  [
+   5,
+   0,
+   "The plate should be pushed to the front of the stove"
+  ],
+  [
+   5,
+   0,
+   "Push the plate so that it is at the front of the stove"
+  ],
+  [
+   5,
+   1,
+   "Could you push the plate to the front of the stove?"
+  ],
+  [
+   5,
+   1,
+   "Push the plate to the front of the stove, please."
+  ],
+  [
+   5,
+   1,
+   "Hey, can you move the plate to the front of the stove?"
+  ],
+  [
+   5,
+   1,
+   "I need you to push the plate to the front of the stove."
+  ],
+  [
+   5,
+   1,
+   "Let me know when you push the plate to the front of the stove."
+  ],
+  [
+   5,
+   1,
+   "Just push the plate to the front of the stove, okay?"
+  ],
+  [
+   5,
+   1,
+   "Can you give me a hand pushing the plate to the front of the stove?"
+  ],
+  [
+   5,
+   1,
+   "Would you mind pushing the plate to the front of the stove?"
+  ],
+  [
+   5,
+   1,
+   "Push that plate to the front of the stove, thanks."
+  ],
+  [
+   5,
+   1,
+   "Go ahead and push the plate to the front of the stove."
+  ],
+  [
+   5,
+   2,
+   "Could you kindly assist me in moving the plate to the front of the stove so that it\u2019s within easy reach for cooking?"
+  ],
+  [
+   5,
+   2,
+   "I would be very grateful if you could gently push the plate towards the front of the stove to make it more accessible for the upcoming meal preparation."
+  ],
+  [
+   5,
+   2,
+   "Might I ask you to help by moving the plate to the front of the stove, as it will make it easier to access while cooking?"
+  ],
+  [
+   5,
+   2,
+   "If you don\u2019t mind, could you please push the plate to the front of the stove so that it\u2019s positioned properly for use?"
+  ],
+  [
+   5,
+   2,
+   "I\u2019d appreciate it if you could kindly move the plate to the front of the stove to ensure it\u2019s in the right place for cooking."
+  ],
+  [
+   5,
+   2,
+   "Would you be so kind as to push the plate to the front of the stove, allowing for better access during meal preparation?"
+  ],
+  [
+   5,
+   2,
+   "If it\u2019s not too much trouble, could you please move the plate to the front of the stove so it\u2019s ready for use?"
+  ],
+  [
+   5,
+   2,
+   "I\u2019m wondering if you could assist me by pushing the plate to the front of the stove, as it will help streamline the cooking process."
+  ],
+  [
+   5,
+   2,
+   "Could you help me by relocating the plate to the front of the stove, making it easier to reach when I need it?"
+  ],
+  [
+   5,
+   2,
+   "Would you mind if I asked you to gently push the plate to the front of the stove, as it\u2019s more convenient for cooking?"
+  ],
+  [
+   5,
+   3,
+   "It's a beautiful day outside. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "The time is 3:45 PM. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "The cat is sitting on the counter. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "There's a storm approaching. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "The oven is preheating. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "I need to make dinner soon. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "The lights in the kitchen are flickering. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "The dog is barking loudly. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "The temperature is rising. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   3,
+   "The timer just went off. Push the plate to the front of the stove."
+  ],
+  [
+   5,
+   4,
+   "Slide the plate to the front of the stove."
+  ],
+  [
+   5,
+   4,
+   "Bring the plate to the front of the stove."
+  ],
+  [
+   5,
+   4,
+   "Carry the plate to the front of the stove."
+  ],
+  [
+   5,
+   4,
+   "Direct the plate to the front of the stove."
+  ],
+  [
+   5,
+   4,
+   "Position the plate at the front of the stove."
+  ],
+  [
+   5,
+   4,
+   "Move the plate forward to the stove."
+  ],
+  [
+   5,
+   5,
+   "The plate is located at the front of the stove."
+  ],
+  [
+   5,
+   5,
+   "The plate is positioned in front of the stove."
+  ],
+  [
+   5,
+   5,
+   "The plate is placed at the front area of the stove."
+  ],
+  [
+   5,
+   5,
+   "The plate is situated at the front part of the stove."
+  ],
+  [
+   5,
+   5,
+   "The plate is now at the front of the stove."
+  ],
+  [
+   5,
+   5,
+   "The plate is positioned so that it is in front of the stove."
+  ],
+  [
+   5,
+   5,
+   "The plate is located where the front of the stove is."
+  ],
+  [
+   5,
+   5,
+   "The plate is placed in front of the stove's location."
+  ],
+  [
+   5,
+   5,
+   "The plate is at the front side of the stove."
+  ],
+  [
+   5,
+   5,
+   "The plate is now situated at the front of the stove."
+  ],
+  [
+   6,
+   0,
+   "Transfer the cream cheese to the bowl"
+  ],
+  [
+   6,
+   0,
+   "The bowl should have the cream cheese in it"
+  ],
+  [
+   6,
+   0,
+   "Put the cream cheese into the bowl"
+  ],
+  [
+   6,
+   0,
+   "The cream cheese needs to be in the bowl"
+  ],
+  [
+   6,
+   0,
+   "Insert the cream cheese into the bowl"
+  ],
+  [
+   6,
+   0,
+   "Position the cream cheese in the bowl"
+  ],
+  [
+   6,
+   0,
+   "The bowl must contain the cream cheese"
+  ],
+  [
+   6,
+   1,
+   "Could you put the cream cheese in the bowl?"
+  ],
+  [
+   6,
+   1,
+   "Just put the cream cheese in the bowl, will you?"
+  ],
+  [
+   6,
+   1,
+   "I need the cream cheese in the bowl, can you do that?"
+  ],
+  [
+   6,
+   1,
+   "Could you please put the cream cheese into the bowl?"
+  ],
+  [
+   6,
+   1,
+   "Put the cream cheese in the bowl, okay?"
+  ],
+  [
+   6,
+   1,
+   "Would you mind putting the cream cheese in the bowl?"
+  ],
+  [
+   6,
+   1,
+   "Let me know when you put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   1,
+   "I need the cream cheese in the bowl, so put it there."
+  ],
+  [
+   6,
+   1,
+   "Put the cream cheese in the bowl, thanks."
+  ],
+  [
+   6,
+   2,
+   "Could you kindly place the cream cheese into the bowl, please? It would be helpful for the recipe to have all the ingredients organized and ready to use."
+  ],
+  [
+   6,
+   2,
+   "I was wondering if you could put the cream cheese in the bowl. It would make things much easier for the cooking process to have everything in its proper place."
+  ],
+  [
+   6,
+   2,
+   "Would you mind putting the cream cheese in the bowl? Having the ingredients neatly arranged will make the preparation go more smoothly."
+  ],
+  [
+   6,
+   2,
+   "If you don\u2019t mind, could you put the cream cheese into the bowl? It would be great to have all the items in order so we can proceed without any confusion."
+  ],
+  [
+   6,
+   2,
+   "Might I ask you to place the cream cheese in the bowl? Keeping the ingredients in their designated spots helps maintain a tidy and efficient workspace."
+  ],
+  [
+   6,
+   2,
+   "Could you please put the cream cheese in the bowl? It would be very kind of you, and it will make the task much simpler for everyone involved."
+  ],
+  [
+   6,
+   2,
+   "Would you be so kind as to place the cream cheese into the bowl? Having the items in their correct locations ensures that everything runs smoothly during the task."
+  ],
+  [
+   6,
+   2,
+   "I\u2019m asking if you could put the cream cheese in the bowl. It would make the process more organized and less time-consuming for everyone."
+  ],
+  [
+   6,
+   2,
+   "Could you kindly put the cream cheese in the bowl? It\u2019s always better to have things in order so we don\u2019t have to search for anything later."
+  ],
+  [
+   6,
+   2,
+   "If you would, could you place the cream cheese in the bowl? Keeping the ingredients in their proper places helps make the entire task more efficient and pleasant."
+  ],
+  [
+   6,
+   3,
+   "It's a sunny day outside, so put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "The clock shows 3 PM, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "The cat is sleeping on the couch, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "There's a strong wind blowing today, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "The robot just finished cleaning the kitchen, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "It's raining heavily outside, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "The temperature is 72 degrees Fahrenheit, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "The dog is barking at the mailman, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "The fridge just made a strange noise, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   3,
+   "The sun is setting behind the hills, put the cream cheese in the bowl."
+  ],
+  [
+   6,
+   4,
+   "Put cream cheese in the bowl."
+  ],
+  [
+   6,
+   4,
+   "Move cream cheese to the bowl."
+  ],
+  [
+   6,
+   4,
+   "Place cream cheese in the bowl."
+  ],
+  [
+   6,
+   4,
+   "Transfer cream cheese to the bowl."
+  ],
+  [
+   6,
+   4,
+   "Position cream cheese inside the bowl."
+  ],
+  [
+   6,
+   4,
+   "Put cream cheese into the bowl."
+  ],
+  [
+   6,
+   4,
+   "Locate cream cheese in the bowl."
+  ],
+  [
+   6,
+   4,
+   "Place the cream cheese in the bowl."
+  ],
+  [
+   6,
+   5,
+   "The cream cheese is located in the bowl."
+  ],
+  [
+   6,
+   5,
+   "The bowl contains the cream cheese."
+  ],
+  [
+   6,
+   5,
+   "The cream cheese has been placed into the bowl."
+  ],
+  [
+   6,
+   5,
+   "The bowl is filled with cream cheese."
+  ],
+  [
+   6,
+   5,
+   "The cream cheese is inside the bowl."
+  ],
+  [
+   6,
+   5,
+   "The bowl now holds the cream cheese."
+  ],
+  [
+   6,
+   5,
+   "The cream cheese is situated in the bowl."
+  ],
+  [
+   6,
+   5,
+   "The bowl is where the cream cheese is placed."
+  ],
+  [
+   6,
+   5,
+   "The cream cheese is within the bowl."
+  ],
+  [
+   6,
+   5,
+   "The bowl contains the cream cheese as required."
+  ],
+  [
+   7,
+   0,
+   "Activate the stove"
+  ],
+  [
+   7,
+   0,
+   "The stove needs to be turned on"
+  ],
+  [
+   7,
+   0,
+   "On the stove, turn it on"
+  ],
+  [
+   7,
+   0,
+   "Enable the stove"
+  ],
+  [
+   7,
+   0,
+   "The stove should be switched on"
+  ],
+  [
+   7,
+   0,
+   "Turn the stove into an active state"
+  ],
+  [
+   7,
+   0,
+   "Activate the stove's power"
+  ],
+  [
+   7,
+   0,
+   "Switch the stove to the on position"
+  ],
+  [
+   7,
+   0,
+   "Put the stove in the on state"
+  ],
+  [
+   7,
+   1,
+   "Could you turn on the stove please?"
+  ],
+  [
+   7,
+   1,
+   "Mind if I ask you to turn on the stove?"
+  ],
+  [
+   7,
+   1,
+   "Just need you to turn on the stove, thanks."
+  ],
+  [
+   7,
+   1,
+   "Can you go ahead and turn on the stove?"
+  ],
+  [
+   7,
+   1,
+   "Would you be able to turn on the stove?"
+  ],
+  [
+   7,
+   1,
+   "Let me know when you turn on the stove."
+  ],
+  [
+   7,
+   1,
+   "Go ahead and turn on the stove for me."
+  ],
+  [
+   7,
+   1,
+   "Could you turn on the stove real quick?"
+  ],
+  [
+   7,
+   1,
+   "I need the stove turned on, can you do that?"
+  ],
+  [
+   7,
+   1,
+   "Could you turn on the stove? Thanks."
+  ],
+  [
+   7,
+   2,
+   "Would you kindly turn on the stove for me, as I need to start preparing dinner and the kitchen is currently quite chilly?"
+  ],
+  [
+   7,
+   2,
+   "If you don\u2019t mind, could you please turn on the stove so I can begin cooking and make the kitchen a bit warmer?"
+  ],
+  [
+   7,
+   2,
+   "I was wondering if you could turn on the stove, as I\u2019m getting ready to make some food and the room feels a little cool."
+  ],
+  [
+   7,
+   2,
+   "Might I ask you to turn on the stove, so I can start cooking and make the kitchen more comfortable?"
+  ],
+  [
+   7,
+   2,
+   "Could you do me a favor and turn on the stove, as I need to prepare a meal and the temperature is a bit low?"
+  ],
+  [
+   7,
+   2,
+   "I hope it\u2019s not too much trouble, but could you turn on the stove so I can begin cooking and warm up the kitchen?"
+  ],
+  [
+   7,
+   2,
+   "Would you be so kind as to turn on the stove, since I\u2019m about to start making dinner and the room is rather cold?"
+  ],
+  [
+   7,
+   2,
+   "If it\u2019s okay with you, could you please turn on the stove so I can get started with cooking and make the kitchen more pleasant?"
+  ],
+  [
+   7,
+   2,
+   "I\u2019m getting ready to cook and the kitchen is a bit chilly, so would you mind turning on the stove for me?"
+  ],
+  [
+   7,
+   2,
+   "Could you turn on the stove, please, so I can begin preparing a meal and make the kitchen a little warmer?"
+  ],
+  [
+   7,
+   3,
+   "It's a beautiful sunny day today. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "The time is 3:45 PM. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "I need to water the plants later. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "There was a light rain in the morning. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "The dog is sleeping on the couch. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "I just received a call from my friend. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "The mail arrived this afternoon. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "I\u2019m making dinner for tonight. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "The temperature is quite warm outside. Turn on the stove."
+  ],
+  [
+   7,
+   3,
+   "I need to check the mail before dinner. Turn on the stove."
+  ],
+  [
+   7,
+   4,
+   "Power on the stove."
+  ],
+  [
+   7,
+   4,
+   "Ignite the stove."
+  ],
+  [
+   7,
+   4,
+   "Turn the stove on."
+  ],
+  [
+   7,
+   4,
+   "Operate the stove."
+  ],
+  [
+   7,
+   4,
+   "Light the stove."
+  ],
+  [
+   7,
+   5,
+   "The stove is ignited and ready for cooking."
+  ],
+  [
+   7,
+   5,
+   "The stove's burner is activated and producing heat."
+  ],
+  [
+   7,
+   5,
+   "The stove is switched on and functioning properly."
+  ],
+  [
+   7,
+   5,
+   "The stove's flame is lit and burning steadily."
+  ],
+  [
+   7,
+   5,
+   "The stove has been turned on and is now operational."
+  ],
+  [
+   7,
+   5,
+   "The stove is in the on position and heating up."
+  ],
+  [
+   7,
+   5,
+   "The stove's ignition system has been engaged."
+  ],
+  [
+   7,
+   5,
+   "The stove is active and ready to be used for cooking."
+  ],
+  [
+   7,
+   5,
+   "The stove is on and emitting heat for food preparation."
+  ],
+  [
+   7,
+   5,
+   "The stove has been started and is now providing heat."
+  ],
+  [
+   8,
+   0,
+   "Place the bowl onto the plate"
+  ],
+  [
+   8,
+   0,
+   "Position the bowl on top of the plate"
+  ],
+  [
+   8,
+   0,
+   "Put the plate under the bowl"
+  ],
+  [
+   8,
+   0,
+   "The bowl should be placed on the plate"
+  ],
+  [
+   8,
+   0,
+   "On the plate, put the bowl"
+  ],
+  [
+   8,
+   0,
+   "Transfer the bowl to the plate"
+  ],
+  [
+   8,
+   0,
+   "Set the bowl down on the plate"
+  ],
+  [
+   8,
+   0,
+   "The plate needs the bowl placed on it"
+  ],
+  [
+   8,
+   0,
+   "Bowl placement on the plate is required"
+  ],
+  [
+   8,
+   0,
+   "Put the bowl in position on the plate"
+  ],
+  [
+   8,
+   1,
+   "Could you put the bowl on the plate?"
+  ],
+  [
+   8,
+   1,
+   "Maybe you could put the bowl on the plate."
+  ],
+  [
+   8,
+   1,
+   "I need you to put the bowl on the plate."
+  ],
+  [
+   8,
+   1,
+   "Can you put the bowl on the plate?"
+  ],
+  [
+   8,
+   1,
+   "Let me know when you put the bowl on the plate."
+  ],
+  [
+   8,
+   1,
+   "Please put the bowl on the plate."
+  ],
+  [
+   8,
+   1,
+   "Would you mind putting the bowl on the plate?"
+  ],
+  [
+   8,
+   1,
+   "I think you should put the bowl on the plate."
+  ],
+  [
+   8,
+   1,
+   "Can I ask you to put the bowl on the plate?"
+  ],
+  [
+   8,
+   1,
+   "Could you do me a favor and put the bowl on the plate?"
+  ],
+  [
+   8,
+   2,
+   "Could you kindly place the bowl onto the plate, please? It would be very helpful for organizing the kitchen counter."
+  ],
+  [
+   8,
+   2,
+   "Would you mind putting the bowl on top of the plate? That would make it easier to serve the food neatly."
+  ],
+  [
+   8,
+   2,
+   "If you could, please put the bowl on the plate. It would make the table look more tidy and organized."
+  ],
+  [
+   8,
+   2,
+   "Might I ask you to put the bowl on the plate? It would help keep the workspace clean and prepared."
+  ],
+  [
+   8,
+   2,
+   "Could you do me a favor and place the bowl on the plate? That would be a great help in keeping everything in order."
+  ],
+  [
+   8,
+   2,
+   "Would you be so kind as to put the bowl on the plate? It would make the dining area more presentable."
+  ],
+  [
+   8,
+   2,
+   "If possible, could you put the bowl on the plate? It would assist in maintaining a neat and functional kitchen space."
+  ],
+  [
+   8,
+   2,
+   "Please put the bowl on the plate, if you don\u2019t mind. It would help in setting the table properly."
+  ],
+  [
+   8,
+   2,
+   "Could you kindly put the bowl on the plate? It would make the arrangement more aesthetically pleasing and practical."
+  ],
+  [
+   8,
+   2,
+   "Would you be able to place the bowl on the plate? It would be very helpful for the upcoming meal preparation."
+  ],
+  [
+   8,
+   3,
+   "It's a beautiful day outside. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "The clock just struck three. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "The cat is sleeping on the couch. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "I need to finish my coffee before leaving. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "The sun is setting behind the hills. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "The temperature dropped suddenly. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "I should clean the kitchen before dinner. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "The mail arrived just now. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "The plants are looking thirsty today. Put the bowl on the plate."
+  ],
+  [
+   8,
+   3,
+   "There's a storm approaching. Put the bowl on the plate."
+  ],
+  [
+   8,
+   4,
+   "Move the bowl to the plate."
+  ],
+  [
+   8,
+   4,
+   "Bowl to plate."
+  ],
+  [
+   8,
+   4,
+   "Put bowl on plate."
+  ],
+  [
+   8,
+   4,
+   "Bowl on plate."
+  ],
+  [
+   8,
+   4,
+   "Transfer bowl to plate."
+  ],
+  [
+   8,
+   4,
+   "Place bowl onto plate."
+  ],
+  [
+   8,
+   4,
+   "Bowl onto plate."
+  ],
+  [
+   8,
+   5,
+   "A bowl is placed on a plate."
+  ],
+  [
+   8,
+   5,
+   "The bowl is positioned on top of the plate."
+  ],
+  [
+   8,
+   5,
+   "The plate has the bowl resting on it."
+  ],
+  [
+   8,
+   5,
+   "The bowl is located on the plate."
+  ],
+  [
+   8,
+   5,
+   "The plate contains the bowl."
+  ],
+  [
+   8,
+   5,
+   "The bowl is situated on the plate."
+  ],
+  [
+   8,
+   5,
+   "The plate is holding the bowl."
+  ],
+  [
+   8,
+   5,
+   "The bowl is sitting on the plate."
+  ],
+  [
+   8,
+   5,
+   "The plate is under the bowl."
+  ],
+  [
+   8,
+   5,
+   "The bowl is placed upon the plate."
+  ],
+  [
+   9,
+   0,
+   "Place the wine bottle onto the rack"
+  ],
+  [
+   9,
+   0,
+   "Position the wine bottle on the rack"
+  ],
+  [
+   9,
+   0,
+   "Put the rack under the wine bottle"
+  ],
+  [
+   9,
+   0,
+   "Transfer the wine bottle to the rack"
+  ],
+  [
+   9,
+   0,
+   "Locate the wine bottle and place it on the rack"
+  ],
+  [
+   9,
+   0,
+   "Move the wine bottle to the rack"
+  ],
+  [
+   9,
+   0,
+   "Set the wine bottle on the rack"
+  ],
+  [
+   9,
+   0,
+   "The wine bottle should be placed on the rack"
+  ],
+  [
+   9,
+   0,
+   "Position the rack with the wine bottle on it"
+  ],
+  [
+   9,
+   0,
+   "Put the wine bottle in the rack location"
+  ],
+  [
+   9,
+   1,
+   "Could you put that wine bottle on the rack?"
+  ],
+  [
+   9,
+   1,
+   "Mind if I ask you to place the wine bottle on the rack?"
+  ],
+  [
+   9,
+   1,
+   "Just need you to put the wine bottle on the rack, okay?"
+  ],
+  [
+   9,
+   1,
+   "Can you put the wine bottle on the rack for me?"
+  ],
+  [
+   9,
+   1,
+   "Would you mind putting the wine bottle on the rack?"
+  ],
+  [
+   9,
+   1,
+   "I need you to put the wine bottle on the rack, thanks."
+  ],
+  [
+   9,
+   1,
+   "Could you please put the wine bottle on the rack?"
+  ],
+  [
+   9,
+   1,
+   "Can you take the wine bottle and put it on the rack?"
+  ],
+  [
+   9,
+   1,
+   "Let me know when you put the wine bottle on the rack."
+  ],
+  [
+   9,
+   1,
+   "I\u2019m asking you to put the wine bottle on the rack."
+  ],
+  [
+   9,
+   2,
+   "Could you kindly place the wine bottle on the rack for me, as it would be much more convenient for everyone involved?"
+  ],
+  [
+   9,
+   2,
+   "I would be very grateful if you could put the wine bottle on the rack, as it will help keep the area organized and tidy."
+  ],
+  [
+   9,
+   2,
+   "If you don\u2019t mind, would you please put the wine bottle on the rack, as it\u2019s the most suitable place for it to be stored?"
+  ],
+  [
+   9,
+   2,
+   "Might I ask you to put the wine bottle on the rack, as it\u2019s the designated spot for such items and will help maintain order?"
+  ],
+  [
+   9,
+   2,
+   "I hope you don\u2019t mind, but could you put the wine bottle on the rack, as it\u2019s the best place for it to be kept safe and accessible?"
+  ],
+  [
+   9,
+   2,
+   "Would you be so kind as to put the wine bottle on the rack, as it would make the space more organized and easier to navigate?"
+  ],
+  [
+   9,
+   2,
+   "If it\u2019s not too much trouble, could you place the wine bottle on the rack, as it\u2019s the ideal location for it and will help keep things tidy?"
+  ],
+  [
+   9,
+   2,
+   "I\u2019m sure you\u2019ll understand, but could you put the wine bottle on the rack, as it\u2019s the most appropriate place for it and will make the room more organized?"
+  ],
+  [
+   9,
+   2,
+   "Please, could you put the wine bottle on the rack, as it\u2019s the designated spot and will help keep everything in its proper place?"
+  ],
+  [
+   9,
+   2,
+   "Would you mind putting the wine bottle on the rack, as it\u2019s the best location for it and will help maintain a neat and functional living space?"
+  ],
+  [
+   9,
+   3,
+   "It's a beautiful day outside, so put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "The clock shows 3 PM, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "The sky is clear today, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "It's almost time for dinner, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "The sun is shining brightly, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "The temperature is perfect, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "The birds are singing outside, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "It's time to start the evening, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "The wind is calm today, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   3,
+   "The day is getting warmer, put the wine bottle on the rack."
+  ],
+  [
+   9,
+   4,
+   "Place wine bottle on rack"
+  ],
+  [
+   9,
+   4,
+   "Put wine bottle onto rack"
+  ],
+  [
+   9,
+   4,
+   "Position wine bottle on the rack"
+  ],
+  [
+   9,
+   4,
+   "Set wine bottle on rack"
+  ],
+  [
+   9,
+   4,
+   "Move wine bottle to rack"
+  ],
+  [
+   9,
+   4,
+   "Place the wine bottle on rack"
+  ],
+  [
+   9,
+   4,
+   "Position the wine bottle on rack"
+  ],
+  [
+   9,
+   4,
+   "Move the wine bottle to rack"
+  ],
+  [
+   9,
+   4,
+   "Set the wine bottle on rack"
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is placed on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is located on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is situated on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is positioned on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is found on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is resting on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is standing on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is properly placed on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is correctly positioned on the rack."
+  ],
+  [
+   9,
+   5,
+   "The wine bottle is in its designated place on the rack."
+  ],
+  [
+   10,
+   0,
+   "Place the alphabet soup and the tomato sauce into the basket"
+  ],
+  [
+   10,
+   0,
+   "The basket needs both the tomato sauce and the alphabet soup placed in it"
+  ],
+  [
+   10,
+   0,
+   "Put the tomato sauce and the alphabet soup in the basket"
+  ],
+  [
+   10,
+   0,
+   "The task is to put both the tomato sauce and the alphabet soup into the basket"
+  ],
+  [
+   10,
+   0,
+   "Place both the tomato sauce and the alphabet soup into the basket"
+  ],
+  [
+   10,
+   0,
+   "The basket should contain both the alphabet soup and the tomato sauce"
+  ],
+  [
+   10,
+   0,
+   "Put the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   0,
+   "Both the alphabet soup and the tomato sauce must be placed in the basket"
+  ],
+  [
+   10,
+   0,
+   "Into the basket, put both the tomato sauce and the alphabet soup"
+  ],
+  [
+   10,
+   0,
+   "The basket requires both the alphabet soup and the tomato sauce to be put in it"
+  ],
+  [
+   10,
+   1,
+   "Could you put the alphabet soup and the tomato sauce in the basket?"
+  ],
+  [
+   10,
+   1,
+   "Would you mind putting both the alphabet soup and the tomato sauce into the basket?"
+  ],
+  [
+   10,
+   1,
+   "Can you grab the alphabet soup and the tomato sauce and put them in the basket?"
+  ],
+  [
+   10,
+   1,
+   "Please put the alphabet soup and the tomato sauce in the basket."
+  ],
+  [
+   10,
+   1,
+   "I need you to put the alphabet soup and the tomato sauce in the basket."
+  ],
+  [
+   10,
+   1,
+   "Could you take the alphabet soup and the tomato sauce and put them in the basket?"
+  ],
+  [
+   10,
+   1,
+   "Let me know when you put the alphabet soup and the tomato sauce in the basket."
+  ],
+  [
+   10,
+   1,
+   "I want the alphabet soup and the tomato sauce in the basket\u2014could you do that?"
+  ],
+  [
+   10,
+   1,
+   "Put the alphabet soup and the tomato sauce in the basket, will you?"
+  ],
+  [
+   10,
+   1,
+   "Do you think you could put the alphabet soup and the tomato sauce in the basket?"
+  ],
+  [
+   10,
+   2,
+   "Could you kindly place both the alphabet soup and the tomato sauce into the basket for me, please? It would be very helpful to have them organized together."
+  ],
+  [
+   10,
+   2,
+   "I would greatly appreciate it if you could put the alphabet soup and the tomato sauce in the basket. It would make things much easier to manage."
+  ],
+  [
+   10,
+   2,
+   "Might I ask you to place the alphabet soup and the tomato sauce into the basket? It would be a big help with keeping the kitchen tidy."
+  ],
+  [
+   10,
+   2,
+   "If you could please put both the alphabet soup and the tomato sauce in the basket, that would be wonderful. It would save me some time and effort."
+  ],
+  [
+   10,
+   2,
+   "Would you be so kind as to put the alphabet soup and the tomato sauce in the basket? It would make it much simpler to carry them around."
+  ],
+  [
+   10,
+   2,
+   "Could you kindly place the alphabet soup and the tomato sauce in the basket? It would help me keep everything in order and ready for use."
+  ],
+  [
+   10,
+   2,
+   "I would be grateful if you could put both the alphabet soup and the tomato sauce into the basket. It would make it easier for me to handle them later."
+  ],
+  [
+   10,
+   2,
+   "If you don\u2019t mind, could you please put the alphabet soup and the tomato sauce in the basket? It would be a great assistance in keeping things sorted."
+  ],
+  [
+   10,
+   2,
+   "Would you mind placing the alphabet soup and the tomato sauce in the basket? It would be a helpful thing to do, especially since they\u2019re both quite heavy."
+  ],
+  [
+   10,
+   2,
+   "I hope you don\u2019t mind, but could you put the alphabet soup and the tomato sauce in the basket? It would make the process of getting them ready much smoother."
+  ],
+  [
+   10,
+   3,
+   "It's a cloudy day today. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "The sun is shining brightly. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "The clock shows 3:00 PM. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "There's a strong breeze outside. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "The temperature is dropping rapidly. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "The moon is visible in the sky. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "The birds are singing loudly. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "It's time to prepare dinner. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "The window is open wide. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   3,
+   "The flowers are blooming beautifully. A household robot has to do this task: \"put both the alphabet soup and the tomato sauce in the basket"
+  ],
+  [
+   10,
+   4,
+   "Place alphabet soup and tomato sauce in the basket."
+  ],
+  [
+   10,
+   4,
+   "Transfer both the alphabet soup and tomato sauce to the basket."
+  ],
+  [
+   10,
+   4,
+   "Add the alphabet soup and tomato sauce to the basket."
+  ],
+  [
+   10,
+   4,
+   "Put both items\u2014alphabet soup and tomato sauce\u2014in the basket."
+  ],
+  [
+   10,
+   4,
+   "Move the alphabet soup and tomato sauce to the basket."
+  ],
+  [
+   10,
+   4,
+   "Put both the alphabet soup and tomato sauce in the basket."
+  ],
+  [
+   10,
+   4,
+   "Place both items, alphabet soup and tomato sauce, in the basket."
+  ],
+  [
+   10,
+   5,
+   "The alphabet soup and the tomato sauce are both placed in the basket."
+  ],
+  [
+   10,
+   5,
+   "Both the alphabet soup and the tomato sauce are located inside the basket."
+  ],
+  [
+   10,
+   5,
+   "The basket contains both the alphabet soup and the tomato sauce."
+  ],
+  [
+   10,
+   5,
+   "The alphabet soup and the tomato sauce have been put into the basket."
+  ],
+  [
+   10,
+   5,
+   "Both items, the alphabet soup and the tomato sauce, are in the basket."
+  ],
+  [
+   10,
+   5,
+   "The basket holds the alphabet soup and the tomato sauce."
+  ],
+  [
+   10,
+   5,
+   "The alphabet soup and the tomato sauce are now inside the basket."
+  ],
+  [
+   10,
+   5,
+   "The basket is filled with the alphabet soup and the tomato sauce."
+  ],
+  [
+   10,
+   5,
+   "The alphabet soup and the tomato sauce are placed within the basket."
+  ],
+  [
+   10,
+   5,
+   "Both the alphabet soup and the tomato sauce are stored in the basket."
+  ],
+  [
+   11,
+   0,
+   "Place the cream cheese box and the butter into the basket"
+  ],
+  [
+   11,
+   0,
+   "The basket needs both the butter and the cream cheese box"
+  ],
+  [
+   11,
+   0,
+   "Put the butter and the cream cheese box in the basket"
+  ],
+  [
+   11,
+   0,
+   "Into the basket, place both the butter and the cream cheese box"
+  ],
+  [
+   11,
+   0,
+   "The task is to put the butter and the cream cheese box into the basket"
+  ],
+  [
+   11,
+   0,
+   "Both the butter and the cream cheese box should be placed in the basket"
+  ],
+  [
+   11,
+   0,
+   "Put the cream cheese box and the butter into the basket"
+  ],
+  [
+   11,
+   0,
+   "The basket must contain both the butter and the cream cheese box"
+  ],
+  [
+   11,
+   0,
+   "Place both the butter and the cream cheese box in the basket"
+  ],
+  [
+   11,
+   0,
+   "The butter and the cream cheese box need to be put into the basket"
+  ],
+  [
+   11,
+   1,
+   "Could you put the cream cheese box and the butter in the basket?"
+  ],
+  [
+   11,
+   1,
+   "Put the cream cheese box and the butter into the basket, please."
+  ],
+  [
+   11,
+   1,
+   "I need you to put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   1,
+   "Can you put the cream cheese box and the butter in the basket for me?"
+  ],
+  [
+   11,
+   1,
+   "Let me know when you put the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   1,
+   "Just put the cream cheese box and the butter in the basket, okay?"
+  ],
+  [
+   11,
+   1,
+   "Could you grab the cream cheese box and the butter and put them in the basket?"
+  ],
+  [
+   11,
+   1,
+   "Put the cream cheese box and the butter in the basket, thanks."
+  ],
+  [
+   11,
+   1,
+   "I\u2019d appreciate it if you put the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   1,
+   "Please put the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   2,
+   "Could you kindly place both the cream cheese box and the butter into the basket for me? It would be very helpful to have them organized in the basket for easy access later."
+  ],
+  [
+   11,
+   2,
+   "I would greatly appreciate it if you could put the cream cheese box and the butter into the basket. It makes meal preparation much smoother when everything is ready to go."
+  ],
+  [
+   11,
+   2,
+   "Would you mind placing both the cream cheese box and the butter into the basket? It would make things much more convenient for the upcoming cooking session."
+  ],
+  [
+   11,
+   2,
+   "If you could put the cream cheese box and the butter in the basket, that would be so kind of you. Having all the ingredients together in one place is very efficient."
+  ],
+  [
+   11,
+   2,
+   "I\u2019m sure you\u2019ll be happy to help by putting the cream cheese box and the butter into the basket. It\u2019s always nice to have things neatly arranged before starting to cook."
+  ],
+  [
+   11,
+   2,
+   "Could you please put both the cream cheese box and the butter into the basket? It would be a big help in keeping the kitchen tidy and ready for use."
+  ],
+  [
+   11,
+   2,
+   "Would it be possible for you to place the cream cheese box and the butter in the basket? It would make the process of preparing breakfast much more organized and pleasant."
+  ],
+  [
+   11,
+   2,
+   "I\u2019d like to ask you to put the cream cheese box and the butter in the basket. It\u2019s a small favor that would go a long way in making things run smoothly."
+  ],
+  [
+   11,
+   2,
+   "If you could kindly place both the cream cheese box and the butter into the basket, that would be wonderful. It\u2019s a simple task that will save us a lot of time later."
+  ],
+  [
+   11,
+   2,
+   "Could you please take the time to put the cream cheese box and the butter into the basket? It would be very helpful in ensuring all the ingredients are prepared and ready to use."
+  ],
+  [
+   11,
+   3,
+   "It's a beautiful sunny day today. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "The clock shows 3 PM. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "The cat is sleeping on the couch. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "There's a strong wind blowing outside. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "The garden looks lovely this morning. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "The refrigerator is slightly open. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "The sun is setting behind the trees. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "The dog is barking at the mailman. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "The temperature is rising quickly. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   3,
+   "The neighbor is watering the plants. Put both the cream cheese box and the butter in the basket."
+  ],
+  [
+   11,
+   4,
+   "Place cream cheese box and butter in the basket."
+  ],
+  [
+   11,
+   4,
+   "Put both cream cheese box and butter into the basket."
+  ],
+  [
+   11,
+   4,
+   "Position cream cheese box and butter in the basket."
+  ],
+  [
+   11,
+   4,
+   "Transfer cream cheese box and butter to the basket."
+  ],
+  [
+   11,
+   4,
+   "Deposit cream cheese box and butter in the basket."
+  ],
+  [
+   11,
+   4,
+   "Store cream cheese box and butter in the basket."
+  ],
+  [
+   11,
+   4,
+   "Add cream cheese box and butter to the basket."
+  ],
+  [
+   11,
+   4,
+   "Locate cream cheese box and butter in the basket."
+  ],
+  [
+   11,
+   5,
+   "The cream cheese box and the butter are both placed in the basket."
+  ],
+  [
+   11,
+   5,
+   "The basket contains both the cream cheese box and the butter."
+  ],
+  [
+   11,
+   5,
+   "Both the cream cheese box and the butter have been put into the basket."
+  ],
+  [
+   11,
+   5,
+   "The basket has the cream cheese box and the butter inside it."
+  ],
+  [
+   11,
+   5,
+   "The cream cheese box and the butter are located within the basket."
+  ],
+  [
+   11,
+   5,
+   "The basket includes both the cream cheese box and the butter."
+  ],
+  [
+   11,
+   5,
+   "Both items, the cream cheese box and the butter, are in the basket."
+  ],
+  [
+   11,
+   5,
+   "The cream cheese box and the butter are situated in the basket."
+  ],
+  [
+   11,
+   5,
+   "The basket holds both the cream cheese box and the butter."
+  ],
+  [
+   11,
+   5,
+   "The cream cheese box and the butter are placed inside the basket."
+  ],
+  [
+   12,
+   0,
+   "Place the moka pot on the stove and turn it on."
+  ],
+  [
+   12,
+   0,
+   "Turn on the stove and position the moka pot on it."
+  ],
+  [
+   12,
+   0,
+   "Activate the stove and put the moka pot there."
+  ],
+  [
+   12,
+   0,
+   "Put the moka pot on the stove and switch it on."
+  ],
+  [
+   12,
+   0,
+   "The stove should be turned on with the moka pot placed on it."
+  ],
+  [
+   12,
+   0,
+   "With the moka pot on the stove, turn the stove on."
+  ],
+  [
+   12,
+   0,
+   "Start the stove and place the moka pot on it."
+  ],
+  [
+   12,
+   0,
+   "The task is to turn on the stove and place the moka pot on it."
+  ],
+  [
+   12,
+   0,
+   "Put the moka pot on the stove and then turn it on."
+  ],
+  [
+   12,
+   0,
+   "Turn the stove on and put the moka pot on it."
+  ],
+  [
+   12,
+   1,
+   "Could you turn on the stove and put the moka pot on it?"
+  ],
+  [
+   12,
+   1,
+   "Please go ahead and turn on the stove, then put the moka pot on it."
+  ],
+  [
+   12,
+   1,
+   "Just turn on the stove and place the moka pot on it, okay?"
+  ],
+  [
+   12,
+   1,
+   "Would you mind turning on the stove and putting the moka pot on it?"
+  ],
+  [
+   12,
+   1,
+   "Can you turn on the stove and then put the moka pot on it?"
+  ],
+  [
+   12,
+   1,
+   "Let me know when you've turned on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   1,
+   "Turn on the stove and put the moka pot on it, thanks."
+  ],
+  [
+   12,
+   1,
+   "Could you turn on the stove and put the moka pot on it for me?"
+  ],
+  [
+   12,
+   1,
+   "Please turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   1,
+   "Go ahead and turn on the stove, then put the moka pot on it."
+  ],
+  [
+   12,
+   2,
+   "Could you kindly assist me in turning on the stove and placing the moka pot upon it, so that I may begin the process of brewing coffee?"
+  ],
+  [
+   12,
+   2,
+   "I would greatly appreciate it if you could turn on the stove and place the moka pot on it, so that I can make a nice cup of coffee for the evening."
+  ],
+  [
+   12,
+   2,
+   "Might I ask you to turn on the stove and put the moka pot on it, so that I can enjoy a warm beverage?"
+  ],
+  [
+   12,
+   2,
+   "Could you please turn on the stove and put the moka pot on it, as I would like to start making coffee?"
+  ],
+  [
+   12,
+   2,
+   "If you wouldn\u2019t mind, could you turn on the stove and put the moka pot on it, so that I may brew a fresh pot of coffee?"
+  ],
+  [
+   12,
+   2,
+   "I\u2019m hoping you can help me by turning on the stove and placing the moka pot on it, so that I can make some coffee."
+  ],
+  [
+   12,
+   2,
+   "Would you mind turning on the stove and putting the moka pot on it, so that I can prepare a cup of coffee?"
+  ],
+  [
+   12,
+   2,
+   "I\u2019d like to request that you turn on the stove and put the moka pot on it, so that I can begin the coffee-making process."
+  ],
+  [
+   12,
+   2,
+   "If you could turn on the stove and put the moka pot on it, that would be wonderful, as I\u2019d like to make some coffee."
+  ],
+  [
+   12,
+   3,
+   "It's raining heavily outside, but the robot still needs to turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "The clock shows 8:45 AM, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "The cat is sleeping on the couch, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "The temperature is quite warm today, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "The mail was just delivered, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "The sun is setting in the west, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "The neighbor\u2019s dog is barking loudly, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "It\u2019s time for afternoon tea, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "The window is open and a breeze is coming in, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   3,
+   "The TV is on, playing a documentary, turn on the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   4,
+   "Turn on the stove and place the moka pot on it."
+  ],
+  [
+   12,
+   4,
+   "Switch on the stove and position the moka pot on it."
+  ],
+  [
+   12,
+   4,
+   "Power the stove and place the moka pot on top."
+  ],
+  [
+   12,
+   4,
+   "Start the stove and set the moka pot on it."
+  ],
+  [
+   12,
+   4,
+   "Turn on the stove and place the moka pot on the stove."
+  ],
+  [
+   12,
+   4,
+   "Enable the stove and put the moka pot on it."
+  ],
+  [
+   12,
+   4,
+   "Activate the stove and position the moka pot on it."
+  ],
+  [
+   12,
+   5,
+   "A moka pot is placed on a turned-on stove."
+  ],
+  [
+   12,
+   5,
+   "The stove is on and the moka pot is positioned on it."
+  ],
+  [
+   12,
+   5,
+   "The stove has been activated and the moka pot is now on it."
+  ],
+  [
+   12,
+   5,
+   "The moka pot is on the stove, which is in the process of being turned on."
+  ],
+  [
+   12,
+   5,
+   "The stove is switched on and the moka pot is sitting on it."
+  ],
+  [
+   12,
+   5,
+   "The stove is on and the moka pot is located on it."
+  ],
+  [
+   12,
+   5,
+   "The moka pot is placed on the stove, which is now turned on."
+  ],
+  [
+   12,
+   5,
+   "The stove is activated and the moka pot is on it."
+  ],
+  [
+   12,
+   5,
+   "The stove is in the on position with the moka pot on top of it."
+  ],
+  [
+   12,
+   5,
+   "The moka pot is on the stove, which has been turned on."
+  ],
+  [
+   13,
+   0,
+   "Place the black bowl into the lower drawer of the cabinet and shut it."
+  ],
+  [
+   13,
+   0,
+   "Close the cabinet's bottom drawer after putting the black bowl inside."
+  ],
+  [
+   13,
+   0,
+   "The black bowl should be placed in the cabinet's lower drawer and then the drawer should be closed."
+  ],
+  [
+   13,
+   0,
+   "Put the black bowl into the cabinet's bottom drawer and ensure it is closed."
+  ],
+  [
+   13,
+   0,
+   "Close the bottom drawer of the cabinet once the black bowl is placed inside."
+  ],
+  [
+   13,
+   0,
+   "The task is to put the black bowl in the cabinet's lower drawer and close it."
+  ],
+  [
+   13,
+   0,
+   "Put the black bowl in the bottom drawer of the cabinet and then close it."
+  ],
+  [
+   13,
+   0,
+   "Close the cabinet's bottom drawer after placing the black bowl inside."
+  ],
+  [
+   13,
+   0,
+   "The black bowl must be placed in the cabinet's lower drawer and the drawer closed."
+  ],
+  [
+   13,
+   0,
+   "Put the black bowl into the cabinet's bottom drawer and close the drawer."
+  ],
+  [
+   13,
+   1,
+   "Could you put the black bowl in the bottom drawer of the cabinet and then close it?"
+  ],
+  [
+   13,
+   1,
+   "I need you to place the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   1,
+   "Put the black bowl in the bottom drawer of the cabinet and make sure to close it."
+  ],
+  [
+   13,
+   1,
+   "Can you put the black bowl in the bottom drawer of the cabinet and then close the drawer?"
+  ],
+  [
+   13,
+   1,
+   "Please put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   1,
+   "I want the black bowl in the bottom drawer of the cabinet, and it needs to be closed."
+  ],
+  [
+   13,
+   1,
+   "Put the black bowl in the bottom drawer of the cabinet and close it for me."
+  ],
+  [
+   13,
+   1,
+   "Could you take the black bowl and put it in the bottom drawer of the cabinet, then close it?"
+  ],
+  [
+   13,
+   1,
+   "Put the black bowl in the bottom drawer of the cabinet and close the drawer."
+  ],
+  [
+   13,
+   1,
+   "I need the black bowl in the bottom drawer of the cabinet, and it should be closed."
+  ],
+  [
+   13,
+   2,
+   "Could you kindly place the black bowl into the lower compartment of the cabinet and then ensure the drawer is securely closed? It would be helpful for keeping the kitchen organized and tidy."
+  ],
+  [
+   13,
+   2,
+   "I would greatly appreciate it if you could put the black bowl in the bottom drawer of the cabinet and then close it properly. This will help maintain a neat and functional workspace."
+  ],
+  [
+   13,
+   2,
+   "Would you be so kind as to place the black bowl inside the bottom drawer of the cabinet and then close the drawer? Keeping items in their designated places makes it easier to find them later."
+  ],
+  [
+   13,
+   2,
+   "If you could please put the black bowl into the lower drawer of the cabinet and then close it, that would be very much appreciated. It helps in keeping the cabinet organized and clutter-free."
+  ],
+  [
+   13,
+   2,
+   "I\u2019m hoping you can kindly put the black bowl in the bottom drawer of the cabinet and close it. This simple action will contribute to a more orderly and efficient kitchen environment."
+  ],
+  [
+   13,
+   2,
+   "Might I ask you to place the black bowl in the bottom drawer of the cabinet and then close it? Doing so will ensure that everything remains in its proper place and remains accessible."
+  ],
+  [
+   13,
+   2,
+   "Could you do me a favor and put the black bowl in the bottom drawer of the cabinet and then close it? It\u2019s a small task that makes a big difference in keeping the kitchen tidy."
+  ],
+  [
+   13,
+   2,
+   "Would you mind placing the black bowl into the bottom drawer of the cabinet and closing it? This will help keep the cabinet neat and the items inside well-organized."
+  ],
+  [
+   13,
+   2,
+   "If you could please place the black bowl in the bottom drawer of the cabinet and then close it, that would be wonderful. It\u2019s a simple way to maintain order in the kitchen."
+  ],
+  [
+   13,
+   2,
+   "I would be grateful if you could put the black bowl into the bottom drawer of the cabinet and then close it. This task will help keep the space clean and items properly stored."
+  ],
+  [
+   13,
+   3,
+   "It's raining heavily outside, so the robot should make sure the cabinet is closed properly. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "The time is 3:45 PM, and the robot needs to complete its task quickly. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "The temperature in the room has dropped slightly, but that shouldn\u2019t affect the task. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "The robot should check if all drawers are accessible before proceeding. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "The sunlight is coming in through the window, illuminating the kitchen. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "There\u2019s a slight breeze coming from the open window, but the robot should ignore it. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "The robot should make sure the cabinet is fully closed after the task is done. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "The kitchen is quiet, with only the hum of the refrigerator in the background. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "The robot should avoid any spills while handling the black bowl. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   3,
+   "The robot needs to complete the task without any delays. Put the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   4,
+   "Put the black bowl into the cabinet's bottom drawer and shut it."
+  ],
+  [
+   13,
+   4,
+   "Position the black bowl in the lower drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   4,
+   "Insert the black bowl into the cabinet's bottom drawer and close the drawer."
+  ],
+  [
+   13,
+   4,
+   "Place the black bowl inside the cabinet's lower drawer and close it."
+  ],
+  [
+   13,
+   4,
+   "Put the black bowl in the cabinet's bottom drawer and close the drawer."
+  ],
+  [
+   13,
+   4,
+   "Place the black bowl into the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   4,
+   "Put the black bowl in the cabinet's lower drawer and close the drawer."
+  ],
+  [
+   13,
+   4,
+   "Position the black bowl in the bottom drawer of the cabinet and close it."
+  ],
+  [
+   13,
+   5,
+   "The black bowl is located in the bottom drawer of the cabinet, and the drawer is closed."
+  ],
+  [
+   13,
+   5,
+   "The bottom drawer of the cabinet is closed, and the black bowl is inside it."
+  ],
+  [
+   13,
+   5,
+   "The black bowl is placed in the bottom drawer of the cabinet, which is then closed."
+  ],
+  [
+   13,
+   5,
+   "The cabinet's bottom drawer is closed, containing the black bowl inside."
+  ],
+  [
+   13,
+   5,
+   "The black bowl is inside the bottom drawer of the cabinet, and the drawer is shut."
+  ],
+  [
+   13,
+   5,
+   "The bottom drawer of the cabinet is shut, with the black bowl placed inside."
+  ],
+  [
+   13,
+   5,
+   "The black bowl is in the bottom drawer of the cabinet, and the drawer is closed."
+  ],
+  [
+   13,
+   5,
+   "The cabinet's bottom drawer is closed, and the black bowl is located within it."
+  ],
+  [
+   13,
+   5,
+   "The black bowl is placed inside the bottom drawer of the cabinet, which is then closed."
+  ],
+  [
+   13,
+   5,
+   "The bottom drawer of the cabinet is closed, and the black bowl is stored inside."
+  ],
+  [
+   14,
+   0,
+   "Place the white mug on the left plate and position the yellow and white mug on the right plate."
+  ],
+  [
+   14,
+   0,
+   "Transfer the white mug to the left plate and the yellow and white mug to the right plate."
+  ],
+  [
+   14,
+   0,
+   "Place the white mug on the left plate and the yellow and white mug on the right plate."
+  ],
+  [
+   14,
+   0,
+   "Put the white mug on the left plate and the yellow and white mug on the right plate."
+  ],
+  [
+   14,
+   0,
+   "Position the white mug on the left plate and the yellow and white mug on the right plate."
+  ],
+  [
+   14,
+   0,
+   "Move the white mug to the left plate and the yellow and white mug to the right plate."
+  ],
+  [
+   14,
+   0,
+   "Arrange the white mug on the left plate and the yellow and white mug on the right plate."
+  ],
+  [
+   14,
+   1,
+   "Could you put the white mug on the left plate and also put the yellow and white mug on the right plate?"
+  ],
+  [
+   14,
+   1,
+   "I need you to place the white mug on the left plate and the yellow and white mug on the right plate."
+  ],
+  [
+   14,
+   1,
+   "Put the white mug on the left plate and then put the yellow and white mug on the right plate, okay?"
+  ],
+  [
+   14,
+   1,
+   "Can you move the white mug to the left plate and the yellow and white mug to the right plate?"
+  ],
+  [
+   14,
+   1,
+   "Let me know when you've put the white mug on the left plate and the yellow and white mug on the right plate."
+  ],
+  [
+   14,
+   1,
+   "I want the white mug on the left plate and the yellow and white mug on the right plate\u2014could you do that?"
+  ],
+  [
+   14,
+   1,
+   "Please put the white mug on the left plate and the yellow and white mug on the right plate."
+  ],
+  [
+   14,
+   1,
+   "Put the white mug on the left plate, and the yellow and white mug on the right plate, thanks."
+  ],
+  [
+   14,
+   1,
+   "Could you take the white mug and put it on the left plate, and the yellow and white mug on the right plate?"
+  ],
+  [
+   14,
+   1,
+   "Just put the white mug on the left plate and the yellow and white mug on the right plate, please."
+  ],
+  [
+   14,
+   2,
+   "Could you kindly place the white mug on the left plate and also put the yellow and white mug on the right plate? It would make things much more organized and tidy for everyone."
+  ],
+  [
+   14,
+   2,
+   "I would greatly appreciate it if you could put the white mug on the left plate and the yellow and white mug on the right plate. This arrangement will help keep the kitchen neat and efficient."
+  ],
+  [
+   14,
+   2,
+   "Would you be so kind as to put the white mug on the left plate and the yellow and white mug on the right plate? This will ensure that all the items are in their proper places."
+  ],
+  [
+   14,
+   2,
+   "If you could please put the white mug on the left plate and the yellow and white mug on the right plate, that would be wonderful. It will help maintain order and make the space more pleasant."
+  ],
+  [
+   14,
+   2,
+   "I\u2019m asking you with the utmost politeness to put the white mug on the left plate and the yellow and white mug on the right plate. It would make the setup more balanced and visually appealing."
+  ],
+  [
+   14,
+   2,
+   "Could you do me a favor and put the white mug on the left plate, and the yellow and white mug on the right plate? It would be very helpful in keeping the area well-organized."
+  ],
+  [
+   14,
+   2,
+   "Would you mind putting the white mug on the left plate and the yellow and white mug on the right plate? I believe this will make the task easier to manage and more visually harmonious."
+  ],
+  [
+   14,
+   2,
+   "I hope you don\u2019t mind, but could you put the white mug on the left plate and the yellow and white mug on the right plate? It would make the arrangement more logical and space-efficient."
+  ],
+  [
+   14,
+   2,
+   "If you could put the white mug on the left plate and the yellow and white mug on the right plate, that would be a great help. It\u2019s important to have everything in its correct spot."
+  ],
+  [
+   14,
+   2,
+   "I\u2019m sure you\u2019ll agree that putting the white mug on the left plate and the yellow and white mug on the right plate would be a thoughtful way to organize the space. Could you do that, please?"
+  ],
+  [
+   14,
+   3,
+   "It's a sunny day today. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "The time is 3 PM. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "There was a heavy rain last night. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "The garden looks beautiful today. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "The weather is quite cold. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "I had a good breakfast this morning. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "The clock just struck noon. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "The cat is sleeping on the couch. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "The sun is setting behind the mountains. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   3,
+   "I just finished my work. A household robot has to do this task: \"put the white mug on the left plate and put the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   4,
+   "Place white mug on left plate, yellow and white mug on right plate."
+  ],
+  [
+   14,
+   4,
+   "Move white mug to left plate; place yellow and white mug on right plate."
+  ],
+  [
+   14,
+   4,
+   "Put white mug on left, and yellow and white mug on right."
+  ],
+  [
+   14,
+   4,
+   "Position white mug on left plate, yellow and white mug on right plate."
+  ],
+  [
+   14,
+   4,
+   "Transfer white mug to left plate, and yellow and white mug to right plate."
+  ],
+  [
+   14,
+   4,
+   "Put white mug on left, yellow and white mug on right."
+  ],
+  [
+   14,
+   4,
+   "Place white mug on left plate, and yellow and white mug on right plate."
+  ],
+  [
+   14,
+   4,
+   "Move white mug to left, yellow and white mug to right."
+  ],
+  [
+   14,
+   5,
+   "Place the white mug on the left plate and place the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   5,
+   "Position the white mug on the left plate and position the yellow and white mug on the right plate"
+  ],
+  [
+   14,
+   5,
+   "Set the white mug on the left plate and set the yellow and white mug on the right plate"
+  ],
+  [
+   15,
+   0,
+   "Place the book in the back compartment of the caddy after picking it up."
+  ],
+  [
+   15,
+   0,
+   "The robot should pick up the book and then put it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   0,
+   "Put the book into the back compartment of the caddy once it has been picked up."
+  ],
+  [
+   15,
+   0,
+   "The task is to pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   0,
+   "After picking up the book, place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   0,
+   "Place the book in the back compartment of the caddy following the action of picking it up."
+  ],
+  [
+   15,
+   0,
+   "The robot must pick up the book and then put it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   0,
+   "Put the book into the back compartment of the caddy after picking it up."
+  ],
+  [
+   15,
+   0,
+   "The book should be picked up and placed in the back compartment of the caddy."
+  ],
+  [
+   15,
+   1,
+   "Can you pick up the book and put it in the back part of the caddy?"
+  ],
+  [
+   15,
+   1,
+   "Could you grab the book and place it in the back compartment of the caddy?"
+  ],
+  [
+   15,
+   1,
+   "Please get the book and put it in the back of the caddy."
+  ],
+  [
+   15,
+   1,
+   "Would you mind picking up the book and putting it in the back compartment of the caddy?"
+  ],
+  [
+   15,
+   1,
+   "I need you to pick up the book and place it in the back of the caddy."
+  ],
+  [
+   15,
+   1,
+   "Can you take the book and put it in the back part of the caddy?"
+  ],
+  [
+   15,
+   1,
+   "Could you get the book and put it in the back compartment of the caddy?"
+  ],
+  [
+   15,
+   1,
+   "Let me know when you've picked up the book and placed it in the back of the caddy."
+  ],
+  [
+   15,
+   1,
+   "Just pick up the book and put it in the back compartment of the caddy, okay?"
+  ],
+  [
+   15,
+   1,
+   "Please pick up the book and place it in the back of the caddy."
+  ],
+  [
+   15,
+   2,
+   "Could you kindly pick up the book and carefully place it in the back compartment of the caddy? I would appreciate it if you could handle the book with care to avoid any damage."
+  ],
+  [
+   15,
+   2,
+   "Would you be so kind as to retrieve the book and put it into the back compartment of the caddy? It would be great if you could ensure the book is safely stored there."
+  ],
+  [
+   15,
+   2,
+   "I was wondering if you could assist me by picking up the book and placing it in the back compartment of the caddy. It would be helpful to have the book organized in that location."
+  ],
+  [
+   15,
+   2,
+   "Might I ask you to pick up the book and place it in the back compartment of the caddy? It would make things more efficient if the book is in the right place."
+  ],
+  [
+   15,
+   2,
+   "Could you please pick up the book and put it into the back compartment of the caddy? It would be very much appreciated if you could do this with care and precision."
+  ],
+  [
+   15,
+   2,
+   "Would you mind if I asked you to pick up the book and place it in the back compartment of the caddy? It would be great if the book is stored there for easy access later."
+  ],
+  [
+   15,
+   2,
+   "I\u2019d like to ask you politely if you could pick up the book and place it in the back compartment of the caddy. It\u2019s important that the book is in the correct location."
+  ],
+  [
+   15,
+   2,
+   "Could you kindly carry out the task of picking up the book and placing it in the back compartment of the caddy? It would be very helpful to have the book in that spot."
+  ],
+  [
+   15,
+   2,
+   "Might you be able to pick up the book and put it into the back compartment of the caddy? It would be much easier if the book is stored in that area."
+  ],
+  [
+   15,
+   2,
+   "I hope you don\u2019t mind if I ask you to pick up the book and place it in the back compartment of the caddy. It would be a great help to have the book organized in that location."
+  ],
+  [
+   15,
+   3,
+   "It's a beautiful day today. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "The meeting starts in ten minutes. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "The cat is sitting on the table. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "I need to remember to water the plants later. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "The oven is preheating to 350 degrees. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "There's a storm coming tonight. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "The mail arrived this morning. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "I should check the mailbox after dinner. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "The clock just struck three. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   3,
+   "The garden looks amazing today. Pick up the book and place it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   4,
+   "Retrieve the book and place it in the back of the caddy."
+  ],
+  [
+   15,
+   4,
+   "Take the book and put it into the back compartment of the caddy."
+  ],
+  [
+   15,
+   4,
+   "Grab the book and position it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   4,
+   "Lift the book and place it in the back part of the caddy."
+  ],
+  [
+   15,
+   4,
+   "Obtain the book and store it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   4,
+   "Fetch the book and put it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   4,
+   "Collect the book and place it into the back compartment of the caddy."
+  ],
+  [
+   15,
+   4,
+   "Bring the book and put it in the back compartment of the caddy."
+  ],
+  [
+   15,
+   5,
+   "The book is in the back compartment of the caddy."
+  ],
+  [
+   15,
+   5,
+   "The back compartment of the caddy contains the book."
+  ],
+  [
+   15,
+   5,
+   "The book has been moved to the back compartment of the caddy."
+  ],
+  [
+   15,
+   5,
+   "The caddy's back compartment holds the book."
+  ],
+  [
+   15,
+   5,
+   "The book is located in the back compartment of the caddy."
+  ],
+  [
+   15,
+   5,
+   "The back compartment of the caddy is where the book is placed."
+  ],
+  [
+   15,
+   5,
+   "The book is now inside the back compartment of the caddy."
+  ],
+  [
+   15,
+   5,
+   "The caddy's back compartment has the book in it."
+  ],
+  [
+   15,
+   5,
+   "The book is situated in the back compartment of the caddy."
+  ],
+  [
+   15,
+   5,
+   "The back compartment of the caddy contains the book that was picked up."
+  ],
+  [
+   16,
+   0,
+   "Place the white mug on the plate and position the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   0,
+   "Position the chocolate pudding to the right of the plate and put the white mug on the plate."
+  ],
+  [
+   16,
+   0,
+   "Put the white mug on the plate and place the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   0,
+   "Place the chocolate pudding to the right of the plate and put the white mug on the plate."
+  ],
+  [
+   16,
+   0,
+   "Put the chocolate pudding to the right of the plate while placing the white mug on the plate."
+  ],
+  [
+   16,
+   0,
+   "Position the white mug on the plate and place the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   0,
+   "Put the white mug on the plate and position the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   0,
+   "Position the chocolate pudding to the right of the plate and place the white mug on the plate."
+  ],
+  [
+   16,
+   0,
+   "Put the chocolate pudding to the right of the plate and place the white mug on the plate."
+  ],
+  [
+   16,
+   1,
+   "Could you put the white mug on the plate and then place the chocolate pudding to the right of the plate?"
+  ],
+  [
+   16,
+   1,
+   "I need you to put the white mug on the plate and put the chocolate pudding next to the plate, on the right side."
+  ],
+  [
+   16,
+   1,
+   "Put the white mug on the plate and then move the chocolate pudding so it's to the right of the plate."
+  ],
+  [
+   16,
+   1,
+   "Can you place the white mug on the plate and position the chocolate pudding to the right of it?"
+  ],
+  [
+   16,
+   1,
+   "Please put the white mug on the plate and then put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   1,
+   "I want the white mug on the plate and the chocolate pudding to the right of the plate\u2014can you do that?"
+  ],
+  [
+   16,
+   1,
+   "Put the white mug on the plate and then put the chocolate pudding next to it, on the right."
+  ],
+  [
+   16,
+   1,
+   "Could you place the white mug on the plate and position the chocolate pudding to the right of the plate?"
+  ],
+  [
+   16,
+   1,
+   "Put the white mug on the plate and then put the chocolate pudding to the right side of the plate."
+  ],
+  [
+   16,
+   1,
+   "I need the white mug on the plate and the chocolate pudding to the right of the plate\u2014can you handle that?"
+  ],
+  [
+   16,
+   2,
+   "Could you kindly place the white mug on the plate and then position the chocolate pudding to the right of the plate, so everything is neatly arranged for our meal?"
+  ],
+  [
+   16,
+   2,
+   "If you wouldn\u2019t mind, please put the white mug on the plate and then place the chocolate pudding to the right of the plate, helping to make the table look tidy and welcoming."
+  ],
+  [
+   16,
+   2,
+   "Would you be so kind as to put the white mug on the plate and then put the chocolate pudding to the right of the plate, ensuring everything is in its proper place for dinner?"
+  ],
+  [
+   16,
+   2,
+   "I\u2019d be grateful if you could put the white mug on the plate and then place the chocolate pudding to the right of the plate, making the setup both functional and aesthetically pleasing."
+  ],
+  [
+   16,
+   2,
+   "Could you please put the white mug on the plate and then put the chocolate pudding to the right of the plate, so the table is prepared nicely for our gathering?"
+  ],
+  [
+   16,
+   2,
+   "If you could, kindly put the white mug on the plate and then place the chocolate pudding to the right of the plate, making the arrangement look elegant and organized."
+  ],
+  [
+   16,
+   2,
+   "Would you mind putting the white mug on the plate and then placing the chocolate pudding to the right of the plate, so everything is in order for our meal?"
+  ],
+  [
+   16,
+   2,
+   "I\u2019d appreciate it if you could put the white mug on the plate and then put the chocolate pudding to the right of the plate, helping to keep the kitchen tidy and ready."
+  ],
+  [
+   16,
+   2,
+   "Could you please put the white mug on the plate and then place the chocolate pudding to the right of the plate, ensuring that the setup is both practical and visually appealing?"
+  ],
+  [
+   16,
+   2,
+   "If you wouldn\u2019t mind, please put the white mug on the plate and then position the chocolate pudding to the right of the plate, so the table is set up nicely for our time together."
+  ],
+  [
+   16,
+   3,
+   "It's a sunny day today. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "The clock shows 3 PM. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "There's a gentle breeze outside. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "The temperature is dropping slightly. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "The sky is clear and blue. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "The flowers in the garden are blooming. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "The sun is setting behind the hills. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "It's time to have a snack. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "The birds are singing in the trees. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   3,
+   "The room is quiet and calm. Put the white mug on the plate and put the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   4,
+   "Place white mug on plate, position chocolate pudding to the right of plate"
+  ],
+  [
+   16,
+   4,
+   "Put white mug on plate and chocolate pudding to the right of plate"
+  ],
+  [
+   16,
+   4,
+   "Position white mug on plate, place chocolate pudding to its right"
+  ],
+  [
+   16,
+   4,
+   "Put the white mug on the plate, and the chocolate pudding to the right"
+  ],
+  [
+   16,
+   4,
+   "Place white mug on plate, then chocolate pudding to the right of plate"
+  ],
+  [
+   16,
+   4,
+   "Put white mug on plate, chocolate pudding to the right of plate"
+  ],
+  [
+   16,
+   4,
+   "Position the white mug on the plate, and place chocolate pudding to the right"
+  ],
+  [
+   16,
+   4,
+   "Place white mug on plate, then put chocolate pudding to the right of plate"
+  ],
+  [
+   16,
+   4,
+   "Put white mug on plate, and position chocolate pudding to the right"
+  ],
+  [
+   16,
+   4,
+   "Place the white mug on the plate, and the chocolate pudding to the right of it"
+  ],
+  [
+   16,
+   5,
+   "A white mug is placed on the plate and the chocolate pudding is positioned to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The white mug is on the plate and the chocolate pudding is located to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The plate has a white mug on it, and the chocolate pudding is to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The white mug is placed on the plate, with the chocolate pudding to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The plate contains the white mug, and the chocolate pudding is positioned to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The white mug is on the plate, and the chocolate pudding is placed to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The plate has the white mug, and the chocolate pudding is located to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The white mug is on the plate, and the chocolate pudding is situated to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The plate holds the white mug, and the chocolate pudding is to the right of the plate."
+  ],
+  [
+   16,
+   5,
+   "The white mug is placed on the plate, and the chocolate pudding is positioned to the right of the plate."
+  ],
+  [
+   17,
+   0,
+   "Place the alphabet soup and the cream cheese box into the basket"
+  ],
+  [
+   17,
+   0,
+   "The basket needs both the alphabet soup and the cream cheese box placed in it"
+  ],
+  [
+   17,
+   0,
+   "Insert the alphabet soup and the cream cheese box into the basket"
+  ],
+  [
+   17,
+   0,
+   "The task is to put the cream cheese box and the alphabet soup in the basket"
+  ],
+  [
+   17,
+   0,
+   "Both the alphabet soup and the cream cheese box should be placed in the basket"
+  ],
+  [
+   17,
+   0,
+   "Put the cream cheese box and the alphabet soup into the basket"
+  ],
+  [
+   17,
+   0,
+   "The basket requires the alphabet soup and the cream cheese box to be put in it"
+  ],
+  [
+   17,
+   0,
+   "Place the cream cheese box and the alphabet soup in the basket"
+  ],
+  [
+   17,
+   0,
+   "The alphabet soup and the cream cheese box must be put in the basket"
+  ],
+  [
+   17,
+   0,
+   "Into the basket, place both the alphabet soup and the cream cheese box"
+  ],
+  [
+   17,
+   1,
+   "Could you put the alphabet soup and the cream cheese box in the basket?"
+  ],
+  [
+   17,
+   1,
+   "I need you to put both the alphabet soup and the cream cheese box into the basket."
+  ],
+  [
+   17,
+   1,
+   "Can you place the alphabet soup and the cream cheese box in the basket?"
+  ],
+  [
+   17,
+   1,
+   "Put the alphabet soup and the cream cheese box in the basket, please."
+  ],
+  [
+   17,
+   1,
+   "Would you mind putting the alphabet soup and the cream cheese box in the basket?"
+  ],
+  [
+   17,
+   1,
+   "I'm asking you to put the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   1,
+   "Can you put the alphabet soup and the cream cheese box into the basket?"
+  ],
+  [
+   17,
+   1,
+   "Please put the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   1,
+   "I need the alphabet soup and the cream cheese box in the basket\u2014could you do that?"
+  ],
+  [
+   17,
+   1,
+   "Put the alphabet soup and the cream cheese box in the basket, would you?"
+  ],
+  [
+   17,
+   2,
+   "Could you kindly place both the alphabet soup and the cream cheese box into the basket for me? It would be very helpful to have them organized together."
+  ],
+  [
+   17,
+   2,
+   "I would appreciate it if you could put the alphabet soup and the cream cheese box into the basket. It\u2019s easier to manage things when they\u2019re all in one place."
+  ],
+  [
+   17,
+   2,
+   "Might I ask you to place both the alphabet soup and the cream cheese box in the basket? It would make the kitchen a bit neater and more organized."
+  ],
+  [
+   17,
+   2,
+   "If you could put the alphabet soup and the cream cheese box into the basket, that would be wonderful. It helps keep the countertop tidy and everything in order."
+  ],
+  [
+   17,
+   2,
+   "Please put both the alphabet soup and the cream cheese box in the basket, if you don\u2019t mind. It would be great to have them all stored together."
+  ],
+  [
+   17,
+   2,
+   "Would you be so kind as to place the alphabet soup and the cream cheese box into the basket? It would be a great help in keeping things sorted."
+  ],
+  [
+   17,
+   2,
+   "I\u2019m sure you\u2019d be happy to put the alphabet soup and the cream cheese box in the basket. It makes the process of preparing meals more efficient."
+  ],
+  [
+   17,
+   2,
+   "Could you please put both the alphabet soup and the cream cheese box into the basket? It would make it easier for me to find them later."
+  ],
+  [
+   17,
+   2,
+   "If you could place the alphabet soup and the cream cheese box in the basket, that would be very much appreciated. It helps in keeping the kitchen area clean."
+  ],
+  [
+   17,
+   2,
+   "Would you mind putting both the alphabet soup and the cream cheese box into the basket? It\u2019s a small favor that would make things much simpler."
+  ],
+  [
+   17,
+   3,
+   "It's a beautiful sunny day today. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "The clock shows 3:45 PM. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "There's a light breeze blowing outside. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "The weather forecast says rain is expected later. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "The time is approaching dinner hour. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "The flowers in the garden are looking particularly vibrant. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "It's been a long day at work. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "The dog is waiting patiently by the door. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "The temperature has dropped slightly this morning. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   3,
+   "The mailman just arrived with some packages. Put both the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   4,
+   "Put alphabet soup and cream cheese box in the basket."
+  ],
+  [
+   17,
+   4,
+   "Place both the alphabet soup and cream cheese box into the basket."
+  ],
+  [
+   17,
+   4,
+   "Move the alphabet soup and cream cheese box to the basket."
+  ],
+  [
+   17,
+   4,
+   "Put the alphabet soup and cream cheese box inside the basket."
+  ],
+  [
+   17,
+   4,
+   "Place both items\u2014alphabet soup and cream cheese box\u2014in the basket."
+  ],
+  [
+   17,
+   4,
+   "Transfer the alphabet soup and cream cheese box to the basket."
+  ],
+  [
+   17,
+   4,
+   "Put the alphabet soup and cream cheese box into the basket."
+  ],
+  [
+   17,
+   4,
+   "Add the alphabet soup and cream cheese box to the basket."
+  ],
+  [
+   17,
+   4,
+   "Locate the alphabet soup and cream cheese box and put them in the basket."
+  ],
+  [
+   17,
+   4,
+   "Put the alphabet soup and the cream cheese box in the basket."
+  ],
+  [
+   17,
+   5,
+   "The basket contains both the alphabet soup and the cream cheese box."
+  ],
+  [
+   17,
+   5,
+   "Both the alphabet soup and the cream cheese box are placed in the basket."
+  ],
+  [
+   17,
+   5,
+   "The basket has the alphabet soup and the cream cheese box inside it."
+  ],
+  [
+   17,
+   5,
+   "The alphabet soup and the cream cheese box are both in the basket."
+  ],
+  [
+   17,
+   5,
+   "The basket is holding the alphabet soup and the cream cheese box."
+  ],
+  [
+   17,
+   5,
+   "The alphabet soup and the cream cheese box are located in the basket."
+  ],
+  [
+   17,
+   5,
+   "The basket contains the two items: the alphabet soup and the cream cheese box."
+  ],
+  [
+   17,
+   5,
+   "The basket is filled with the alphabet soup and the cream cheese box."
+  ],
+  [
+   17,
+   5,
+   "Both the alphabet soup and the cream cheese box are inside the basket."
+  ],
+  [
+   17,
+   5,
+   "The basket holds the alphabet soup and the cream cheese box together."
+  ],
+  [
+   18,
+   0,
+   "Put the two moka pots on the stove"
+  ],
+  [
+   18,
+   0,
+   "The stove should have both moka pots placed on it"
+  ],
+  [
+   18,
+   0,
+   "On the stove, put both moka pots"
+  ],
+  [
+   18,
+   0,
+   "Both moka pots need to be put on the stove"
+  ],
+  [
+   18,
+   0,
+   "Put the moka pots on the stove, both of them"
+  ],
+  [
+   18,
+   0,
+   "The stove must have both moka pots placed upon it"
+  ],
+  [
+   18,
+   0,
+   "Both moka pots are to be put on the stove"
+  ],
+  [
+   18,
+   0,
+   "Place the two moka pots on the stove"
+  ],
+  [
+   18,
+   1,
+   "Could you put both moka pots on the stove?"
+  ],
+  [
+   18,
+   1,
+   "Put the two moka pots on the stove, please."
+  ],
+  [
+   18,
+   1,
+   "I need you to place both moka pots on the stove."
+  ],
+  [
+   18,
+   1,
+   "Can you put the two moka pots on the stove?"
+  ],
+  [
+   18,
+   1,
+   "Please put both moka pots on the stove."
+  ],
+  [
+   18,
+   1,
+   "Put those two moka pots on the stove."
+  ],
+  [
+   18,
+   1,
+   "Would you mind putting both moka pots on the stove?"
+  ],
+  [
+   18,
+   1,
+   "Put the moka pots on the stove, there's two of them."
+  ],
+  [
+   18,
+   1,
+   "I want both moka pots on the stove, could you do that?"
+  ],
+  [
+   18,
+   1,
+   "Could you put the two moka pots on the stove for me?"
+  ],
+  [
+   18,
+   2,
+   "Could you kindly place both moka pots onto the stove, please? It would be very helpful for brewing a nice cup of coffee later."
+  ],
+  [
+   18,
+   2,
+   "Would you mind putting both moka pots on the stove? That way, we can start making coffee without any delays."
+  ],
+  [
+   18,
+   2,
+   "If you don\u2019t mind, could you put both moka pots on the stove? It would make the coffee preparation process much smoother."
+  ],
+  [
+   18,
+   2,
+   "I was wondering if you could put both moka pots on the stove. It would be great to have them ready for brewing."
+  ],
+  [
+   18,
+   2,
+   "Might I ask you to place both moka pots on the stove? It would be wonderful to have them preheated for the coffee."
+  ],
+  [
+   18,
+   2,
+   "Would you be so kind as to put both moka pots on the stove? That would make the coffee-making process much easier."
+  ],
+  [
+   18,
+   2,
+   "I\u2019d really appreciate it if you could put both moka pots on the stove. It would be ideal for starting the brewing."
+  ],
+  [
+   18,
+   2,
+   "Could you please put both moka pots on the stove? That would be perfect for getting the coffee ready on time."
+  ],
+  [
+   18,
+   2,
+   "If you could, would you put both moka pots on the stove? It would be very convenient for the coffee preparation."
+  ],
+  [
+   18,
+   2,
+   "Would you be willing to put both moka pots on the stove? It would be great to have them set up for brewing."
+  ],
+  [
+   18,
+   3,
+   "It's a beautiful day outside, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "The clock just struck noon, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "There's a light breeze today, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "The sun is shining brightly, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "It\u2019s already 5 PM, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "The sky is clear and cloudless, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "The temperature has dropped a bit, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "The birds are singing loudly, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "Time to start the evening routine, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   3,
+   "The garden looks lovely today, so put both moka pots on the stove."
+  ],
+  [
+   18,
+   4,
+   "Set both moka pots on the stove."
+  ],
+  [
+   18,
+   4,
+   "Position both moka pots on the stove."
+  ],
+  [
+   18,
+   4,
+   "Move both moka pots to the stove."
+  ],
+  [
+   18,
+   4,
+   "Put each moka pot on the stove."
+  ],
+  [
+   18,
+   4,
+   "Put the moka pots on the stove."
+  ],
+  [
+   18,
+   5,
+   "Both moka pots are placed on the stove."
+  ],
+  [
+   18,
+   5,
+   "The stove has both moka pots positioned on it."
+  ],
+  [
+   18,
+   5,
+   "The two moka pots are now on the stove."
+  ],
+  [
+   18,
+   5,
+   "Both moka pots are situated on the stove."
+  ],
+  [
+   18,
+   5,
+   "The stove contains both moka pots."
+  ],
+  [
+   18,
+   5,
+   "Both moka pots are located on the stove."
+  ],
+  [
+   18,
+   5,
+   "The stove is holding both moka pots."
+  ],
+  [
+   18,
+   5,
+   "Both moka pots are sitting on the stove."
+  ],
+  [
+   18,
+   5,
+   "The stove features both moka pots placed on it."
+  ],
+  [
+   18,
+   5,
+   "Both moka pots are found on the stove."
+  ],
+  [
+   19,
+   0,
+   "Place the yellow and white mug into the microwave and shut it"
+  ],
+  [
+   19,
+   0,
+   "Close the microwave after putting the yellow and white mug inside"
+  ],
+  [
+   19,
+   0,
+   "Put the white and yellow mug in the microwave and close it"
+  ],
+  [
+   19,
+   0,
+   "Insert the yellow and white mug into the microwave and close it"
+  ],
+  [
+   19,
+   0,
+   "The robot should place the yellow and white mug in the microwave and close it"
+  ],
+  [
+   19,
+   0,
+   "Close the microwave once the yellow and white mug is placed inside"
+  ],
+  [
+   19,
+   0,
+   "The task is to put the yellow and white mug in the microwave and close it"
+  ],
+  [
+   19,
+   0,
+   "Put the white and yellow mug into the microwave and shut it"
+  ],
+  [
+   19,
+   0,
+   "Insert the white and yellow mug in the microwave and close it"
+  ],
+  [
+   19,
+   0,
+   "Place the white and yellow mug in the microwave and then close it"
+  ],
+  [
+   19,
+   1,
+   "Could you put the yellow and white mug in the microwave and close it?"
+  ],
+  [
+   19,
+   1,
+   "Put the yellow and white mug in the microwave and close it, please."
+  ],
+  [
+   19,
+   1,
+   "Hey, can you put the yellow and white mug in the microwave and close the door?"
+  ],
+  [
+   19,
+   1,
+   "Go ahead and put the yellow and white mug in the microwave, then close it."
+  ],
+  [
+   19,
+   1,
+   "I need you to put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   1,
+   "Put the yellow mug and the white mug in the microwave and close it."
+  ],
+  [
+   19,
+   1,
+   "Put the yellow and white mug into the microwave and make sure to close it."
+  ],
+  [
+   19,
+   1,
+   "Could you put the yellow and white mug in the microwave and close the door?"
+  ],
+  [
+   19,
+   1,
+   "Please put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   1,
+   "Just put the yellow and white mug in the microwave and close it, okay?"
+  ],
+  [
+   19,
+   2,
+   "Could you kindly place the yellow and white mug inside the microwave and then make sure to close it properly? I'd really appreciate it, as the microwave needs to be sealed to function correctly."
+  ],
+  [
+   19,
+   2,
+   "Might I ask you to put the yellow and white mug into the microwave and close the door afterwards? It would be very helpful for the appliance to operate safely and efficiently."
+  ],
+  [
+   19,
+   2,
+   "If you could please put the yellow and white mug into the microwave and close it, that would be wonderful. Ensuring the door is shut helps the microwave work as intended."
+  ],
+  [
+   19,
+   2,
+   "Would you be so kind as to place the yellow and white mug inside the microwave and then close it? It's important for the appliance to be properly sealed during use."
+  ],
+  [
+   19,
+   2,
+   "I was wondering if you could put the yellow and white mug into the microwave and close it. That way, the microwave can heat the items safely and effectively."
+  ],
+  [
+   19,
+   2,
+   "Could you do me a favor and place the yellow and white mug in the microwave, then close the door? It would make the heating process much smoother and more efficient."
+  ],
+  [
+   19,
+   2,
+   "Would you mind putting the yellow and white mug into the microwave and closing it? This will help ensure that the heating is done properly and without any issues."
+  ],
+  [
+   19,
+   2,
+   "If you don't mind, could you please place the yellow and white mug inside the microwave and close it? It's essential for the appliance to function correctly."
+  ],
+  [
+   19,
+   2,
+   "I hope you don't mind, but could you put the yellow and white mug in the microwave and then close it? This will help maintain the right conditions for heating."
+  ],
+  [
+   19,
+   2,
+   "Would you be willing to put the yellow and white mug into the microwave and close it? It's a small request, but it would make the task much more effective and safe."
+  ],
+  [
+   19,
+   3,
+   "It's raining heavily outside, but the robot should put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "The clock shows 3:45 PM, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "The sun is shining bright today, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "There's a strong wind blowing, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "The temperature is dropping quickly, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "The moon is full and bright, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "The birds are singing in the trees, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "The weather forecast says thunderstorms are coming, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "The clock is ticking loudly, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   3,
+   "The room is getting colder by the minute, put the yellow and white mug in the microwave and close it."
+  ],
+  [
+   19,
+   4,
+   "Place yellow and white mug in microwave, then close it."
+  ],
+  [
+   19,
+   4,
+   "Put yellow and white mug into microwave and close the door."
+  ],
+  [
+   19,
+   4,
+   "Put the yellow and white mug in the microwave, close it."
+  ],
+  [
+   19,
+   4,
+   "Insert yellow and white mug into microwave and close."
+  ],
+  [
+   19,
+   4,
+   "Position yellow and white mug in microwave, then close."
+  ],
+  [
+   19,
+   4,
+   "Place both yellow and white mug in microwave and close."
+  ],
+  [
+   19,
+   4,
+   "Put yellow and white mug in microwave, close the door."
+  ],
+  [
+   19,
+   4,
+   "Place the yellow and white mug inside microwave and close."
+  ],
+  [
+   19,
+   4,
+   "Insert yellow and white mug into microwave and shut it."
+  ],
+  [
+   19,
+   4,
+   "Put yellow and white mug in microwave, then close it."
+  ],
+  [
+   19,
+   5,
+   "The yellow and white mug are placed inside the microwave and the door is closed."
+  ],
+  [
+   19,
+   5,
+   "The microwave contains the yellow and white mug with its door shut."
+  ],
+  [
+   19,
+   5,
+   "The yellow and white mug are inside the microwave, and the microwave is closed."
+  ],
+  [
+   19,
+   5,
+   "The microwave has the yellow and white mug inside and is properly sealed."
+  ],
+  [
+   19,
+   5,
+   "The yellow and white mug are positioned in the microwave and the door is closed."
+  ],
+  [
+   19,
+   5,
+   "The microwave is closed and contains the yellow and white mug."
+  ],
+  [
+   19,
+   5,
+   "The yellow and white mug are placed in the microwave and the door is shut."
+  ],
+  [
+   19,
+   5,
+   "The microwave is closed and holds the yellow and white mug."
+  ],
+  [
+   19,
+   5,
+   "The yellow and white mug are inside the microwave with the door closed."
+  ],
+  [
+   19,
+   5,
+   "The microwave contains the yellow and white mug and is closed."
+  ]
+ ],
+ "seconds": 941.6376304626465
+}

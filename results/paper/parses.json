@@ -1,0 +1,91 @@
+{
+ "parses": {
+  "0": {
+   "instruction": "open the middle drawer of the cabinet",
+   "skill": "open",
+   "object": "middle drawer",
+   "target": "cabinet"
+  },
+  "1": {
+   "instruction": "put the bowl on the stove",
+   "skill": "put",
+   "object": "bowl",
+   "target": "stove"
+  },
+  "2": {
+   "instruction": "put the wine bottle on top of the cabinet",
+   "skill": "put",
+   "object": "wine bottle",
+   "target": "top of the cabinet"
+  },
+  "3": {
+   "instruction": "open the top drawer and put the bowl inside",
+   "skill": "open_drawer",
+   "object": "top drawer",
+   "target": "bowl"
+  },
+  "4": {
+   "instruction": "put the bowl on top of the cabinet",
+   "skill": "put",
+   "object": "bowl",
+   "target": "top of the cabinet"
+  },
+  "5": {
+   "instruction": "push the plate to the front of the stove",
+   "skill": "push",
+   "object": "plate",
+   "target": "front of the stove"
+  },
+  "6": {
+   "instruction": "put the cream cheese in the bowl",
+   "skill": "put",
+   "object": "cream cheese",
+   "target": "bowl"
+  },
+  "7": {
+   "instruction": "turn on the stove",
+   "skill": "turn_on",
+   "object": "stove",
+   "target": null
+  },
+  "8": {
+   "instruction": "put the bowl on the plate",
+   "skill": "put",
+   "object": "bowl",
+   "target": "plate"
+  },
+  "9": {
+   "instruction": "put the wine bottle on the rack",
+   "skill": "put",
+   "object": "wine bottle",
+   "target": "rack"
+  }
+ },
+ "raw": {
+  "0": "{\n  \"skill\": \"open\",\n  \"object\": \"middle drawer\",\n  \"target\": \"cabinet\"\n}",
+  "1": "{\n  \"skill\": \"put\",\n  \"object\": \"bowl\",\n  \"target\": \"stove\"\n}",
+  "2": "{\n  \"skill\": \"put\",\n  \"object\": \"wine bottle\",\n  \"target\": \"top of the cabinet\"\n}",
+  "3": "{\n  \"skill\": \"open_drawer\",\n  \"object\": \"top drawer\",\n  \"target\": \"bowl\"\n}",
+  "4": "{\n  \"skill\": \"put\",\n  \"object\": \"bowl\",\n  \"target\": \"top of the cabinet\"\n}",
+  "5": "{\n  \"skill\": \"push\",\n  \"object\": \"plate\",\n  \"target\": \"front of the stove\"\n}",
+  "6": "{\n  \"skill\": \"put\",\n  \"object\": \"cream cheese\",\n  \"target\": \"bowl\"\n}",
+  "7": "{\n  \"skill\": \"turn_on\",\n  \"object\": \"stove\",\n  \"target\": null\n}",
+  "8": "{\n  \"skill\": \"put\",\n  \"object\": \"bowl\",\n  \"target\": \"plate\"\n}",
+  "9": "{\n  \"skill\": \"put\",\n  \"object\": \"wine bottle\",\n  \"target\": \"rack\"\n}"
+ },
+ "phrases": [
+  "bowl",
+  "cabinet",
+  "cream cheese",
+  "front of the stove",
+  "middle drawer",
+  "plate",
+  "rack",
+  "stove",
+  "top drawer",
+  "top of the cabinet",
+  "wine bottle"
+ ],
+ "finite": true,
+ "seconds": 26.274446487426758
+}

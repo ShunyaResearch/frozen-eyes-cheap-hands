@@ -1,0 +1,54 @@
+{
+ "gpu": "NVIDIA A10",
+ "full_call": {
+  "mean_ms": 77.37,
+  "p95_ms": 77.98,
+  "n": 300,
+  "peak_mb": 764
+ },
+ "vjepa_only": {
+  "mean_ms": 76.91,
+  "p95_ms": 77.33,
+  "n": 300,
+  "peak_mb": 764
+ },
+ "head_only": {
+  "mean_ms": 3.71,
+  "p95_ms": 3.75,
+  "n": 300,
+  "peak_mb": 668
+ },
+ "gflop_vjepa": 2589.9,
+ "gflop_head": 1.67,
+ "Qwen/Qwen3-0.6B": {
+  "mean_ms": 23.88,
+  "p95_ms": 25.76,
+  "n": 50,
+  "peak_mb": 1088
+ },
+ "Qwen/Qwen3-8B": {
+  "mean_ms": 36.88,
+  "p95_ms": 37.41,
+  "n": 50,
+  "peak_mb": 14900
+ },
+ "seconds": 81.08351755142212,
+ "unpadded": {
+  "gpu": "NVIDIA A10",
+  "full_call_unpadded": {
+   "mean_ms": 50.53,
+   "p95_ms": 53.56,
+   "n": 300,
+   "peak_mb": 1297
+  },
+  "vjepa_unpadded": {
+   "mean_ms": 47.51,
+   "p95_ms": 49.4,
+   "n": 300,
+   "peak_mb": 1297
+  },
+  "gflop_vjepa_unpadded": 323.7,
+  "feature_corr_unpadded_vs_padded": 1.0,
+  "seconds": 38.5005304813385
+ }
+}
