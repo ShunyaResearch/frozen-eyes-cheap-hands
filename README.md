@@ -53,7 +53,7 @@ Appendix F (standard-LIBERO findings), the development-set check, and the text o
 LIBERO (commit 8f1084e), LIBERO-Plus (commit 4976dc3), Constellation's `extract_lt_states` (commit cd55954).
 
 ## Other links
-- Paper:
+- Paper: [pre-print](https://shunyaresearch.systems/papers/frozen-eyes-cheap-hands.pdf)
 - Dataset: [huggingface](https://huggingface.co/datasets/shunyaresearch/5.8-M-instructions)
 - Model: [hugging face](https://huggingface.co/shunyaresearch/5.8-M-controller)
 
